@@ -89,14 +89,23 @@ const { title, description, slug } = Astro.props
         navigator.serviceWorker
           .register('/sw.js')
           .then(() => navigator.serviceWorker.ready)
-          .then((reg) =>
+          .then(async (reg) => {
+            // Resource timing only includes completed downloads.
+            if (document.readyState !== 'complete') {
+              await new Promise<void>((resolve) =>
+                window.addEventListener('load', () => resolve(), {
+                  once: true,
+                }),
+              )
+            }
+            await document.fonts.ready
             reg.active?.postMessage({
               page: location.pathname,
               assets: performance
                 .getEntriesByType('resource')
                 .map((e) => e.name),
-            }),
-          )
+            })
+          })
           .catch(() => {})
       }
     </script>

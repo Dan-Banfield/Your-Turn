@@ -2,6 +2,21 @@ import assert from 'node:assert/strict'
 import { chromium } from 'playwright'
 
 const base = process.env.BASE_URL || 'http://localhost:4321'
+async function waitForCachedGuide(page) {
+  const deadline = Date.now() + 10000
+  while (Date.now() < deadline) {
+    if (
+      await page.evaluate(
+        async () =>
+          !!navigator.serviceWorker.controller &&
+          !!(await caches.match(location.pathname)),
+      )
+    )
+      return
+    await new Promise((resolve) => setTimeout(resolve, 100))
+  }
+  assert.fail('Guide was not cached: ' + page.url())
+}
 const browser = await chromium.launch({
   executablePath: process.env.CHROMIUM_PATH,
 })
@@ -72,7 +87,7 @@ try {
   await p.waitForURL('**/games/*/')
   await p.setViewportSize({ width: 360, height: 780 })
   await p.goto(base + '/games/uno/', { waitUntil: 'networkidle' })
-  await p.waitForFunction(async () => !!(await caches.match('/games/uno/')))
+  await waitForCachedGuide(p)
   assert.ok(
     await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
   )
@@ -102,28 +117,20 @@ try {
   const freshCtx = await browser.newContext({ reducedMotion: 'reduce' })
   const freshPage = await freshCtx.newPage()
   await freshPage.goto(base + '/games/catan/', { waitUntil: 'networkidle' })
-  await freshPage.waitForFunction(async () => {
-    const regs = await navigator.serviceWorker.getRegistrations()
-    return (
-      regs.some((reg) => reg.active?.state === 'activated') &&
-      !!(await caches.match('/games/catan/'))
-    )
-  })
+  await waitForCachedGuide(freshPage)
   const cachedStyles = await freshPage.evaluate(async () => {
     const cacheNames = await caches.keys()
     for (const name of cacheNames) {
       const cache = await caches.open(name)
       const keys = await cache.keys()
       if (
-        keys.some((request) =>
-          new URL(request.url).pathname.startsWith('/_astro/'),
-        )
+        keys.some((request) => new URL(request.url).pathname.endsWith('.woff2'))
       )
         return true
     }
     return false
   })
-  assert.ok(cachedStyles, 'first visit cached local styles')
+  assert.ok(cachedStyles, 'first visit cached local fonts')
   await freshCtx.setOffline(true)
   await freshPage.reload()
   assert.equal(await freshPage.locator('h1').textContent(), 'Catan')
@@ -131,6 +138,12 @@ try {
     await freshPage
       .locator('h1')
       .evaluate((el) => getComputedStyle(el).fontFamily.includes('Caprasimo')),
+  )
+  assert.ok(
+    await freshPage.evaluate(async () => {
+      await document.fonts.ready
+      return document.fonts.check('36px Caprasimo')
+    }),
   )
   assert.ok((await freshPage.locator('details').count()) > 0)
   await freshCtx.close()

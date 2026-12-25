@@ -26,10 +26,12 @@ self.addEventListener('message', (event) => {
       const cache = await caches.open(cacheName)
       const urls = event.data.assets.map((s) => new URL(s)).filter(localAsset)
       await Promise.allSettled(
-        [page, ...urls].map(async (url) => {
+        urls.map(async (url) => {
           if (!(await cache.match(url.href))) await cache.add(url.href)
         }),
       )
+      // On first load, make the page available after its assets settle.
+      if (!(await cache.match(page.href))) await cache.add(page.href)
     })(),
   )
 })
