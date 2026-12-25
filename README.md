@@ -15,7 +15,7 @@
 
 </div>
 
-## Why we built Your Turn!
+## Why I built Your Turn!
 
 Everyone has picked a piece and the board is on the table. One person is still reading the rules aloud. Halfway through the scoring section, someone asks, "What do I actually do on my turn?"
 
