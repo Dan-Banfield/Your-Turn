@@ -10,26 +10,9 @@ import { categories, artwork, popular, type Category } from '../lib/catalog'
   description="Search board games, party games and card games for a three-sentence quick start, setup and tips."
 >
   <section class="hero">
-    <img
-      class="mascot left"
-      src="/art/dice.svg"
-      width="320"
-      height="274"
-      alt=""
-    />
-    <img
-      class="mascot right"
-      src="/art/cards.svg"
-      width="320"
-      height="274"
-      alt=""
-    />
-    <h1>
-      Less reading.
-      <br />
-      <span>More playing.</span>
-    </h1>
-    <p>Got a new game? Let’s get you started.</p>
+    <h1 class="visually-hidden">Your Turn! Game guides</h1>
+    <img class="mascot" src="/art/cards.svg" width="320" height="274" alt="" />
+    <p class="subtitle">Got a new game? Let’s get you started.</p>
     <div class="finder">
       <div class="field">
         <Icon name="search" size={30} />
@@ -321,37 +304,25 @@ import { categories, artwork, popular, type Category } from '../lib/catalog'
     })
 </script>
 <style is:global>
-  .hero {
-    text-align: center;
-    position: relative;
-    padding: 58px 0 0;
-  }
-  h1 {
-    font-size: clamp(54px, 6.7vw, 92px);
-    line-height: 0.98;
-    letter-spacing: -0.043em;
-  }
-  h1 span {
-    color: var(--red);
-  }
-  .hero p {
-    margin: 20px 0 26px;
-    font-weight: 600;
-    font-size: clamp(17px, 1.65vw, 22px);
-    letter-spacing: -0.035em;
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
   }
   .mascot {
-    position: absolute;
-    width: 24%;
+    display: block;
+    width: clamp(150px, 42vw, 320px);
     height: auto;
-    top: 13%;
-    pointer-events: none;
+    margin: 16px auto;
   }
-  .left {
-    left: -1.5%;
-  }
-  .right {
-    right: -1.5%;
+  .subtitle {
+    margin: 0 0 clamp(18px, 2vw, 26px);
+    text-align: center;
+    font-weight: 600;
+    font-size: clamp(15px, 2vw, 22px);
+    letter-spacing: -0.035em;
   }
   .finder {
     width: min(660px, 68%);
@@ -634,13 +605,6 @@ import { categories, artwork, popular, type Category } from '../lib/catalog'
     .finder {
       width: 85%;
     }
-    .mascot {
-      top: 14%;
-      width: 23%;
-    }
-    .hero {
-      padding-top: 45px;
-    }
   }
   @media (min-width: 701px) and (max-width: 940px) {
     .filters {
@@ -652,26 +616,6 @@ import { categories, artwork, popular, type Category } from '../lib/catalog'
     }
   }
   @media (max-width: 700px) {
-    .hero {
-      padding-top: 49px;
-    }
-    .hero h1 {
-      font-size: clamp(34px, 8.4vw, 53px);
-    }
-    .mascot {
-      width: 22%;
-      top: 13%;
-    }
-    .left {
-      left: -5%;
-    }
-    .right {
-      right: -5%;
-    }
-    .hero p {
-      font-size: 16px;
-      margin: 18px 0 20px;
-    }
     .finder {
       width: 100%;
     }
@@ -753,16 +697,6 @@ import { categories, artwork, popular, type Category } from '../lib/catalog'
     }
   }
   @media (max-width: 480px) {
-    .mascot {
-      width: 21%;
-      top: 18%;
-    }
-    .hero h1 {
-      font-size: 8.2vw;
-    }
-    .hero p {
-      font-size: 15px;
-    }
     .filters button {
       font-size: 12.5px;
     }
