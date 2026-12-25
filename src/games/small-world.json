@@ -1,0 +1,30 @@
+{
+  "name": "Small World",
+  "aliases": [
+    "Small World board game"
+  ],
+  "category": "strategy",
+  "players": "2–5",
+  "minutes": "40–80",
+  "age": 8,
+  "edition": "Base game",
+  "summary": "Choose a fantasy race and power combination to conquer regions on a crowded map. Collect coins for occupied regions, then send an overextended race into decline and choose a new one. Most coins at game end wins.",
+  "setup": [
+    "Choose the map for the number of players and set the turn marker to round 1.",
+    "Shuffle race banners and special-power badges into a face-up display of 6 combinations; give each player 5 coins.",
+    "Put the remaining coins within reach and set each player's scoring area."
+  ],
+  "firstTurn": "Take the top race-power pair for free, or pay 1 coin onto each pair you pass. For example, take Amazons with the Flying power, then use their tokens to conquer an empty region along a map edge.",
+  "tricky": [
+    "A race in decline cannot conquer or use its race power; it scores only as specified and usually gets one token per region."
+  ],
+  "win": "After the final round, player with the most coins wins.",
+  "references": [
+    {
+      "title": "Small World rulebook",
+      "url": "https://cdn.svc.asmodee.net/production-daysofwonder/uploads/2024/07/7901-SW-rules-EN-2018_lowres.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

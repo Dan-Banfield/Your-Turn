@@ -1,0 +1,28 @@
+{
+  "name": "Decrypto",
+  "aliases": [],
+  "category": "party",
+  "players": "3–8",
+  "minutes": "30",
+  "age": 12,
+  "edition": "2018 edition",
+  "summary": "Each team has four secret words and sends numbered codes using clues. Teammates try to decode their own message while the opposing team intercepts it. Intercept two opposing codes to win, or lose after two failed transmissions.",
+  "setup": [
+    "Split into two teams; each places four secret words behind a screen.",
+    "Give each team a screen, note sheets and code deck; start with zero tokens."
+  ],
+  "firstTurn": "With code 3-1-4, give three clues in that order, then let your team decode the positions.",
+  "tricky": [
+    "Teams must use their own clues to decode before attempting interception.",
+    "Two interception tokens win; two miscommunication tokens lose."
+  ],
+  "win": "First team to intercept two codes wins; a team with two miscommunications loses.",
+  "references": [
+    {
+      "title": "Decrypto rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/decrypto/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

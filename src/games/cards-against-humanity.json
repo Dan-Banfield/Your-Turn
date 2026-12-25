@@ -1,0 +1,28 @@
+{
+  "name": "Cards Against Humanity",
+  "aliases": [],
+  "category": "party",
+  "players": "4–20",
+  "minutes": "30–90",
+  "age": 17,
+  "edition": "US base game",
+  "summary": "One player reads a black prompt card while everyone else submits white cards to complete it. The Card Czar picks a winning answer, and the winner takes the black card; house rules can track the cards or Awesome Points to keep score. End when the group chooses.",
+  "setup": [
+    "Shuffle black and white decks separately.",
+    "Deal ten white cards to each player and choose a first Card Czar."
+  ],
+  "firstTurn": "The Card Czar reads a black prompt; each other player chooses one white card from their hand and submits it face down.",
+  "tricky": [
+    "The Card Czar does not submit an answer.",
+    "Use the number of white cards printed on the prompt."
+  ],
+  "win": "The base game has no fixed end; the group may stop at any time or agree to a score or round limit.",
+  "references": [
+    {
+      "title": "Cards Against Humanity rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/cards-against-humanity/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": true
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Rummikub",
+  "aliases": [
+    "Rummy-O"
+  ],
+  "category": "family",
+  "players": "2–4",
+  "minutes": "30",
+  "age": 7,
+  "edition": "Classic edition (Pressman)",
+  "summary": "Make sets of tiles: groups of the same number in different colours or runs of consecutive numbers in one colour. Manipulate the table’s melds to play tiles from your rack. Empty your rack first to win.",
+  "setup": [
+    "Mix all tiles face down; each player draws 14 onto their rack.",
+    "Keep the remaining tiles as the pool."
+  ],
+  "firstTurn": "For example, make an initial meld of 10-11-12 in one colour (33 points), or draw a tile if you cannot open.",
+  "tricky": [
+    "After opening, you may rearrange table melds, but at the end of your turn every tile must be in valid sets.",
+    "A joker has a value assigned by the set it represents and can be reclaimed by replacing it under edition rules.",
+    "You cannot use table tiles to satisfy the initial 30-point meld."
+  ],
+  "win": "First to play all rack tiles wins; opponents score the value left on their racks as negative points.",
+  "references": [
+    {
+      "title": "Rummikub rules",
+      "url": "https://www.rummikub.com/wp-content/uploads/2019/12/2600-English.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

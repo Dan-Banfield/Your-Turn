@@ -1,0 +1,31 @@
+{
+  "name": "Splendor",
+  "aliases": [
+    "Splendor board game"
+  ],
+  "category": "strategy",
+  "players": "2–4",
+  "minutes": "30",
+  "age": 10,
+  "edition": "Base game",
+  "summary": "Collect gem tokens to buy development cards that provide permanent discounts. Use those discounts to attract nobles and buy more valuable cards. Trigger the end by reaching 15 prestige points; highest score wins.",
+  "setup": [
+    "Shuffle the 3 development decks separately and reveal 4 cards from each deck.",
+    "Reveal nobles equal to the number of players; place gem tokens in reach (4 of each colour for 2 players, 5 for 3, 7 for 4; gold tokens equal the number of players).",
+    "Give each player an empty reserve area; players start without gems or cards."
+  ],
+  "firstTurn": "Take 3 gem tokens of different colours from the supply. For example, take 1 white, 1 blue, and 1 green, then check you have no more than 10 tokens at turn end.",
+  "tricky": [
+    "You may hold at most 10 tokens at turn end.",
+    "A reserved card is private and can be bought later; gold is wild."
+  ],
+  "win": "When someone reaches 15 points, finish the round; highest prestige total wins, with fewer cards breaking ties.",
+  "references": [
+    {
+      "title": "Splendor rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/splendor/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

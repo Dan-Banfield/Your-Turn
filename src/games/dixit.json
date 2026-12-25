@@ -1,0 +1,29 @@
+{
+  "name": "Dixit",
+  "aliases": [],
+  "category": "party",
+  "players": "3–6",
+  "minutes": "30",
+  "age": 8,
+  "edition": "Original base game, deck-end scoring",
+  "summary": "On your turn, choose an illustrated card and give a clue about it without making the clue too obvious or too obscure. Everyone submits a card that could fit, then players secretly vote for the storyteller’s card. Score based on the votes and reach the end of the track with the most points.",
+  "setup": [
+    "Give each player six image cards and a voting dial or tokens.",
+    "Place scoring markers at Start and select a storyteller."
+  ],
+  "firstTurn": "Give a clue such as “a long journey” for one of your images, then add it face down for the group to guess among submitted cards.",
+  "tricky": [
+    "If everyone or nobody finds the storyteller’s picture, the storyteller gets zero and everyone else gets two. Otherwise the storyteller and each correct guesser get three.",
+    "Each non-storyteller also earns one point per vote for their own picture. Never vote for yourself.",
+    "With three players, deal seven cards each and have each non-storyteller submit two images."
+  ],
+  "win": "When the last card is drawn, the player furthest along the scoring track wins.",
+  "references": [
+    {
+      "title": "Dixit rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/dixit/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

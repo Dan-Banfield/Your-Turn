@@ -1,0 +1,30 @@
+{
+  "name": "Hungry Hungry Hippos",
+  "aliases": [
+    "Hungry Hippos"
+  ],
+  "category": "family",
+  "players": "2–4",
+  "minutes": "10",
+  "age": 4,
+  "edition": "Classic edition (Hasbro)",
+  "summary": "Release marbles into the pond and repeatedly press your hippo’s lever to gobble them up. Stop when the marbles are gone and count your catch. The hippo with the most marbles wins.",
+  "setup": [
+    "Attach each hippo to the base and put all marbles in the centre pond.",
+    "Each player takes a hippo."
+  ],
+  "firstTurn": "For example, on “Go”, press your hippo lever to send its mouth into the pond and collect marbles.",
+  "tricky": [
+    "Use only the marbles included with your edition.",
+    "If marbles remain trapped, release them before recounting."
+  ],
+  "win": "Most marbles collected wins.",
+  "references": [
+    {
+      "title": "Hungry Hungry Hippos rules",
+      "url": "https://assets-us-01.kc-usercontent.com:443/500e0a65-283d-00ef-33b2-7f1f20488fe2/8208a484-31f6-43c0-b617-24494c1dbde2/83c830f7431c95e3c7bf8ee1e7c48f60.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Cascadia",
+  "aliases": [
+    "Cascadia: Landmarks"
+  ],
+  "category": "strategy",
+  "players": "1–4",
+  "minutes": "30–45",
+  "age": 10,
+  "edition": "Base game",
+  "summary": "Draft a habitat tile and wildlife token to grow your Pacific Northwest landscape. Place wildlife to match the scoring cards and connect habitat corridors. After 20 turns each, score wildlife and habitats; highest total wins.",
+  "setup": [
+    "Put all wildlife tokens in the bag; randomly select 43 habitat tiles for 1 player, 63 for 2, or 83 for 3–4, then shuffle them face down.",
+    "Choose one scoring card for each of the five wildlife types; give each player one starter tile.",
+    "Reveal 4 habitat tiles, draw 4 wildlife tokens and pair them in order, then place Nature Tokens within reach."
+  ],
+  "firstTurn": "Choose one tile-token pair, add the tile adjacent to your landscape, then place its token on an empty tile showing that wildlife. You may spend a Nature Token to choose any tile and token separately or refresh wildlife tokens; refill both market spaces afterward.",
+  "tricky": [
+    "If all four available wildlife tokens match, refresh all four automatically; with three matching, the active player may refresh those three once that turn.",
+    "A wildlife token can go only on an empty tile that shows that animal; if no legal tile exists, return the token to the bag.",
+    "Nature Tokens can break up a tile-token pair or refresh tokens; spent tokens return to the supply."
+  ],
+  "win": "After each player takes 20 turns, score wildlife patterns, largest habitat corridors, corridor majorities, and remaining Nature Tokens. Highest total wins.",
+  "references": [
+    {
+      "title": "Alderac official Cascadia base game rulebook PDF",
+      "url": "https://www.alderac.com/wp-content/uploads/2025/04/Cascadia_BaseGame_Rulebook_Optimized.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

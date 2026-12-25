@@ -1,0 +1,32 @@
+{
+  "name": "Cribbage",
+  "aliases": [
+    "Crib"
+  ],
+  "category": "two-player",
+  "players": "2",
+  "minutes": "30",
+  "age": 8,
+  "edition": "Standard 2-player rules",
+  "summary": "Play cards in a pegging phase without taking the running total above 31, scoring pairs, runs and sums of 15. Then score your hand and the dealer’s crib after a starter card is revealed. Peg to 121 points first to win.",
+  "setup": [
+    "Use a cribbage board and standard 52-card deck; each player takes two pegs.",
+    "Deal six cards to each player. Each discards two to the dealer’s crib.",
+    "Cut the deck; reveal the starter card (if a jack, dealer pegs two for His Heels)."
+  ],
+  "firstTurn": "For example, non-dealer leads a 4; dealer plays a 5 and announces “9”, continuing without exceeding 31.",
+  "tricky": [
+    "Aces count as one; face cards count as ten.",
+    "Score two for exactly 15 or 31; pairs score 2/6/12 and runs score their length.",
+    "After pegging, score non-dealer’s hand, dealer’s hand, then crib; a starter jack gives nobs to a hand holding it."
+  ],
+  "win": "First player to peg 121 points wins immediately.",
+  "references": [
+    {
+      "title": "Cribbage rules",
+      "url": "https://www.bicyclecards.com/how-to-play/cribbage/"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

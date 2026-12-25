@@ -1,0 +1,31 @@
+{
+  "name": "Lost Cities",
+  "aliases": [
+    "Lost Cities: The Card Game"
+  ],
+  "category": "two-player",
+  "players": "2",
+  "minutes": "30",
+  "age": 10,
+  "edition": "Kosmos edition",
+  "summary": "Start expeditions by playing coloured cards in ascending order and deciding whether to invest in that colour. On each turn play one card and discard one, then draw a replacement. Score each expedition after the deck runs out; highest total wins across agreed rounds.",
+  "setup": [
+    "Shuffle the deck and deal eight cards to each player.",
+    "Place the remaining deck between players; leave five discard piles by colour."
+  ],
+  "firstTurn": "For example, play a blue 3 onto the blue expedition, then draw a replacement card from the deck.",
+  "tricky": [
+    "Cards in each expedition must increase in value; investment cards go before numbered cards.",
+    "An expedition costs 20 points to undertake, so a short expedition can score negatively.",
+    "The game ends immediately when the last deck card is drawn."
+  ],
+  "win": "After three rounds, player with most points wins.",
+  "references": [
+    {
+      "title": "Lost Cities rules (1jour-1jeu)",
+      "url": "https://cdn.1j1ju.com/medias/c8/66/47-lost-cities-rulebook.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

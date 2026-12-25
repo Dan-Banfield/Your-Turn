@@ -1,0 +1,28 @@
+{
+  "name": "Fishbowl",
+  "aliases": [],
+  "category": "party",
+  "players": "4+",
+  "minutes": "30",
+  "age": 12,
+  "edition": "Traditional party game",
+  "summary": "Players write names or phrases on slips and place them in a bowl, then split into teams. Teams reuse the same slips across three rounds: describe freely, act them out, then give a one-word clue. The team with the most correct guesses wins.",
+  "setup": [
+    "Divide into two teams and have each player write three names or short phrases on separate slips.",
+    "Put all slips in a bowl, mix them, and set a timer for each turn."
+  ],
+  "firstTurn": "Draw a slip and describe its phrase without saying it; return guessed slips to the bowl between rounds so the same prompts come back.",
+  "tricky": [
+    "Reuse slips in later rounds so players can recall earlier answers.",
+    "Agree slip quantity, pass rules and number of rounds before starting."
+  ],
+  "win": "Team with the most correctly guessed slips after the final round wins.",
+  "references": [
+    {
+      "title": "How to Play Fish Bowl: Game Rules, Setup, and Prompts (wikiHow)",
+      "url": "https://www.wikihow.com/Play-Fish-Bowl"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

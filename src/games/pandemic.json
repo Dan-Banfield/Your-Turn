@@ -1,0 +1,31 @@
+{
+  "name": "Pandemic",
+  "aliases": [
+    "Pandemic board game"
+  ],
+  "category": "strategy",
+  "players": "2–4",
+  "minutes": "45",
+  "age": 8,
+  "edition": "2020 edition",
+  "summary": "Work together as specialists to treat outbreaks and discover cures for four diseases. On a turn, take four actions, draw player cards and then infect cities. Find all four cures before the player deck runs out or a loss condition occurs.",
+  "setup": [
+    "Put all 4 pawns in Atlanta and place the research station there; set outbreak and infection-rate markers to their starting spaces.",
+    "Deal player cards by player count, then shuffle the correct number of Epidemic cards into the player deck as directed.",
+    "Draw 9 infection cards and place 3 cubes on each city, then draw 3 more for 2 cubes each and 3 more for 1 cube each."
+  ],
+  "firstTurn": "Take up to 4 actions. For example, move your pawn from Atlanta to Chicago, then use another action to treat one disease cube there; after your turn, draw 2 player cards and infect cities.",
+  "tricky": [
+    "Treat Disease removes one cube by default, not every cube; a cured disease needs one action per cube unless eradicated.",
+    "Epidemic intensifies the infection discard."
+  ],
+  "win": "Win immediately when all four cures are discovered; lose if outbreaks, cubes or player cards exceed their limits.",
+  "references": [
+    {
+      "title": "Pandemic rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/pandemic/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

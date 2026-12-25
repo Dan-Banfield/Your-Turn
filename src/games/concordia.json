@@ -1,0 +1,31 @@
+{
+  "name": "Concordia",
+  "aliases": [
+    "Concordia board game"
+  ],
+  "category": "strategy",
+  "players": "2–5",
+  "minutes": "100",
+  "age": 13,
+  "edition": "Base game",
+  "summary": "Expand across the Roman Empire by building houses and trading goods. Each turn play one card from your hand to move, produce, trade or add cards. The game ends when a player builds their last house or buys the final personality; most points from cards wins.",
+  "setup": [
+    "Choose a map and set out its city goods, coins, and houses; place the colonists and scoring markers as the setup diagram shows.",
+    "Give each player a player board, 15 houses, 6 land colonists, 2 sea colonists, and their starting cards and coins per the player aid.",
+    "Lay out the personality cards in the market and give the starting player the praefectus magnus."
+  ],
+  "firstTurn": "Play one card from your hand and do its action. For example, play Architect, move your colonists along connected routes, then build a house in a city where you can pay its printed goods cost.",
+  "tricky": [
+    "Building costs depend on the goods shown on the city and the number of houses already there.",
+    "Final score multipliers are defined by each personality card."
+  ],
+  "win": "Trigger end by placing all houses or buying the last personality; score cards by their deity categories, highest total wins.",
+  "references": [
+    {
+      "title": "Concordia rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/concordia/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

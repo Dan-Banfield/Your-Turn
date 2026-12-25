@@ -1,0 +1,28 @@
+{
+  "name": "The Chameleon",
+  "aliases": [],
+  "category": "party",
+  "players": "3–8",
+  "minutes": "15",
+  "age": 14,
+  "edition": "2017 edition",
+  "summary": "Players share a secret topic and each has a matching code, except the Chameleon. Everyone says a related word without revealing the secret; then players discuss and vote on who lacks it. Find the Chameleon, or the Chameleon can guess the secret topic to escape.",
+  "setup": [
+    "Choose a topic card and distribute code cards, including one Chameleon card.",
+    "Everyone checks their code privately and keeps it hidden."
+  ],
+  "firstTurn": "After checking your secret role, each player says one word related to the shared topic without saying the topic.",
+  "tricky": [
+    "Do not repeat an earlier clue or say the topic itself.",
+    "If caught, the Chameleon gets one chance to guess the secret word."
+  ],
+  "win": "In the standard scored game, the first player to reach 5 points wins; for a single round, the Chameleon wins by escaping or correctly guessing the secret word after being caught.",
+  "references": [
+    {
+      "title": "The Chameleon rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/the-chameleon/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

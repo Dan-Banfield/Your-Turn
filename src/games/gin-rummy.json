@@ -1,0 +1,30 @@
+{
+  "name": "Gin Rummy",
+  "aliases": [
+    "Gin"
+  ],
+  "category": "card",
+  "players": "2",
+  "minutes": "20–30",
+  "age": 10,
+  "edition": "Standard two-player Gin Rummy",
+  "summary": "Draw and discard to organise ten cards into sets and runs, leaving as few unmatched cards as possible. Knock when unmatched deadwood totals 10 or fewer, or go gin with none. First to the agreed target score wins.",
+  "setup": [
+    "Use a standard 52-card deck; deal ten cards each.",
+    "Turn one card face up to start discard pile; rest form stock."
+  ],
+  "firstTurn": "If the upcard is the 6 of diamonds and you hold the 5 and 7 of diamonds, take it to make a run. Discard a different card. If both players pass on the upcard, the non-dealer draws from stock.",
+  "tricky": [
+    "Aces count 1 and face cards 10; a knock is allowed only at 10 deadwood or less.",
+    "The opponent may lay off cards after a knock, except when the knocker has gin."
+  ],
+  "win": "After a knock, score the difference in unmatched points if you have fewer. If tied or behind, your opponent gets the difference plus 10. Gin scores 20 plus all opposing unmatched points. Play to 100. Some editions use 25-point bonuses instead.",
+  "references": [
+    {
+      "title": "Pagat Gin Rummy",
+      "url": "https://www.pagat.com/rummy/ginrummy.html"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

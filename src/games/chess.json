@@ -1,0 +1,32 @@
+{
+  "name": "Chess",
+  "aliases": [
+    "International chess"
+  ],
+  "category": "two-player",
+  "players": "2",
+  "minutes": "30–60",
+  "age": 6,
+  "edition": "FIDE Laws of Chess",
+  "summary": "Move your pieces according to their individual patterns and attack the opposing king. Check means the king is threatened; checkmate ends the game. Checkmate the opponent to win, or draw under specified conditions.",
+  "setup": [
+    "Set the board with a light square at each player’s right-hand corner.",
+    "Place rooks, knights, bishops, queen and king on the back rank; queen starts on her own colour.",
+    "Place eight pawns on the rank in front; White moves first."
+  ],
+  "firstTurn": "For example, White moves the e-pawn from e2 to e4; Black then makes any legal reply.",
+  "tricky": [
+    "Pawns capture diagonally and may move two squares only on their first move if clear.",
+    "Castling, en passant and promotion have specific conditions.",
+    "A player with no legal move is checkmated if in check, otherwise stalemated and drawn."
+  ],
+  "win": "Checkmate the opposing king; draws include stalemate, agreement and other FIDE conditions.",
+  "references": [
+    {
+      "title": "Chess rules",
+      "url": "https://handbook.fide.com/chapter/E012023"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

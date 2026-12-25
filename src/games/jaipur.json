@@ -1,0 +1,31 @@
+{
+  "name": "Jaipur",
+  "aliases": [],
+  "category": "two-player",
+  "players": "2",
+  "minutes": "30",
+  "age": 12,
+  "edition": "Space Cowboys edition",
+  "summary": "Trade goods at the market and sell sets for rupees, while camels help you exchange more cards. Collect bonus tokens for larger sets and keep an eye on the shrinking supply. Win two of the three rounds to become the Maharaja’s trader.",
+  "setup": [
+    "Place 3 camel cards face up between the players.",
+    "Shuffle the other cards and deal 5 to each player; put the rest face down as the deck.",
+    "Draw 2 cards from the deck to fill the market to 5 cards; then each player moves any camels from their hand face up to their own herd.",
+    "Sort goods tokens in descending value piles, shuffle the three bonus token types separately, and place the 3 Seals of Excellence nearby."
+  ],
+  "firstTurn": "For example, if the market shows cloth, take one cloth card into your hand, then refill the market to five cards.",
+  "tricky": [
+    "You may sell only one type per turn; selling three or more earns a bonus token.",
+    "Silver, gold and diamonds require selling at least two at once.",
+    "The camel majority token goes to the player with more camels at round end."
+  ],
+  "win": "Score goods and bonuses; most rupees wins the round. First to win two seals wins the game.",
+  "references": [
+    {
+      "title": "Jaipur rules",
+      "url": "https://cdn.svc.asmodee.net/production-spacecowboys/uploads/2025/11/Rules-JAIPUR-12x17-Version-EN_BD.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

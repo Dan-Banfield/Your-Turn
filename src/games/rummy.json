@@ -1,0 +1,31 @@
+{
+  "name": "Rummy",
+  "aliases": [
+    "Basic Rummy",
+    "Straight Rummy"
+  ],
+  "category": "card",
+  "players": "2–6",
+  "minutes": "20–45",
+  "age": 8,
+  "edition": "Basic Rummy, standard 52-card deck",
+  "summary": "Draw one card, then discard one as you build groups of three or more matching ranks or consecutive cards in one suit. Lay groups down or add cards to existing groups to empty your hand first. Score what everyone else has left and reach your target to win.",
+  "setup": [
+    "Agree a target score. Deal ten cards each for two players, seven for three or four, or six for five or six.",
+    "Put the remaining deck face down and flip one card beside it to start the discards."
+  ],
+  "firstTurn": "If the discard is the 8 of hearts and you hold the 6 and 7 of hearts, take the 8 and lay down the run. Finish by discarding a different card.",
+  "tricky": [
+    "A run must be consecutive and same suit; ace is low in this version.",
+    "You cannot pick up deeper discards."
+  ],
+  "win": "Go out by playing your last card or discarding it. Add up the cards left in all other hands for your score. Aces count one, faces ten and numbers their printed value. First to the agreed target wins.",
+  "references": [
+    {
+      "title": "Pagat Basic Rummy",
+      "url": "https://www.pagat.com/rummy/rummy.html"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

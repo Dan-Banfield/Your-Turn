@@ -1,0 +1,29 @@
+{
+  "name": "Patchwork",
+  "aliases": [],
+  "category": "two-player",
+  "players": "2",
+  "minutes": "30",
+  "age": 8,
+  "edition": "Lookout Games edition",
+  "summary": "Choose a patch from the three pieces ahead of the neutral marker and pay its buttons and time cost. Fit patches onto your personal quilt board to cover space and earn buttons. After both players reach the end, most buttons after empty-space penalties wins.",
+  "setup": [
+    "Give each player a quilt board, five buttons and a time token at the start. Put the single-square patches on the marked spaces of the time board.",
+    "Arrange the regular patches in a circle and place the neutral marker between the smallest patch and the next one clockwise."
+  ],
+  "firstTurn": "For example, choose a patch costing 2 buttons and 1 time, pay 2, advance your marker one space and fit it on your quilt.",
+  "tricky": [
+    "The player further back takes the next turn, even if they just played. On a shared space, the top token goes first.",
+    "Instead of buying, move just past your opponent and take one button per space moved.",
+    "When you reach or pass an income symbol, earn the buttons pictured on your quilt. First to fill a seven-by-seven square gets the special tile."
+  ],
+  "win": "Once both tokens finish, count your buttons, add seven if you earned the special tile, then subtract two per empty square. Most points wins. If tied, the player who finished first wins.",
+  "references": [
+    {
+      "title": "Patchwork rules",
+      "url": "https://www.lookout-spiele.de/upload/en_patchworkanniversary.html_PW10_Rules_EN_web.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

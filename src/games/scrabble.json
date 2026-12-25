@@ -1,0 +1,30 @@
+{
+  "name": "Scrabble",
+  "aliases": [],
+  "category": "family",
+  "players": "2–4",
+  "minutes": "60",
+  "age": 8,
+  "edition": "English language edition (Mattel)",
+  "summary": "Build crossword-style words from letter tiles and score their printed values. Use premium squares and your rack of seven tiles to earn points. The highest score wins when the game ends.",
+  "setup": [
+    "Place the board centrally and put all tiles face down in the bag.",
+    "Each player draws seven tiles; use a tile draw to decide who starts (nearest A).",
+    "Keep a score sheet and appoint a scorekeeper."
+  ],
+  "firstTurn": "For example, play CAT across the centre star, then draw three tiles to refill your rack to seven.",
+  "tricky": [
+    "Words must read left to right or top to bottom and connect to existing play after the opening move.",
+    "Premium squares count only on the turn a tile is first placed there.",
+    "Passing or exchanging tiles is allowed when enough tiles remain in the bag."
+  ],
+  "win": "When the bag is empty and someone plays their last tile, stop play. Subtract the value of each remaining rack from its owner’s score and give those points to the player who went out. Highest score wins.",
+  "references": [
+    {
+      "title": "Scrabble rules",
+      "url": "https://service.mattel.com/instruction_sheets/53639.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

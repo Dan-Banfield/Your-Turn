@@ -1,0 +1,32 @@
+{
+  "name": "Canasta",
+  "aliases": [
+    "Classic Canasta"
+  ],
+  "category": "card",
+  "players": "4",
+  "minutes": "45–90",
+  "age": 12,
+  "edition": "Four-player partnership Canasta",
+  "summary": "Make melds of at least three cards of the same rank and build seven-card canastas. Partners share melds and try to take the discard pile at the right time. First partnership to 5,000 points wins.",
+  "setup": [
+    "Sit opposite your partner. Shuffle two standard decks together with four jokers.",
+    "Deal 11 cards each. Place the rest face down and flip one to start the discard pile. Cover any wild or three with another card until a regular card shows.",
+    "Put red threes on the table and draw replacements. At a team score of zero, your opening melds must total at least 50."
+  ],
+  "firstTurn": "Draw one card from the stock. Three aces make a 60-point meld, enough to open at the start of a game. Lay them down and discard one card.",
+  "tricky": [
+    "Open with 15 points if below zero, 50 up to 1,495, 90 up to 2,995 or 120 from 3,000.",
+    "A natural canasta has no wild cards. A mixed one includes twos or jokers.",
+    "To take a frozen discard pile, meld its top card with two natural matches from your hand and meet any opening requirement."
+  ],
+  "win": "Going out requires a canasta; score melds and bonuses, subtract cards left in hands; first partnership to 5,000 wins.",
+  "references": [
+    {
+      "title": "Pagat Canasta",
+      "url": "https://www.pagat.com/rummy/canasta.html"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

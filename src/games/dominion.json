@@ -1,0 +1,31 @@
+{
+  "name": "Dominion",
+  "aliases": [
+    "Dominion deck-building game"
+  ],
+  "category": "strategy",
+  "players": "2–4",
+  "minutes": "30",
+  "age": 13,
+  "edition": "2nd edition",
+  "summary": "Build a personal deck by buying treasure, action and victory cards from a shared supply. Shuffle your discard pile when your deck runs out, improving future hands. The game ends when Province empties or three supply piles empty; most points wins.",
+  "setup": [
+    "Choose 10 Kingdom card piles and set them out with the basic piles: Copper, Silver, Gold, Estate, Duchy, Province, and Curse as needed.",
+    "Give each player 7 Copper and 3 Estate; shuffle these 10 cards into a starting deck.",
+    "Each player draws 5 cards."
+  ],
+  "firstTurn": "Play your Action card if you have one, then buy a card you can afford. For example, spend 3 Copper to buy a Silver, put it in your discard pile, then discard your hand and draw 5 cards.",
+  "tricky": [
+    "Only one action is available initially, unless cards grant more.",
+    "Victory cards are often dead weight during play but count at the end."
+  ],
+  "win": "Finish the turn if the Province pile or any three Supply piles are empty. Add victory points across your deck, hand and discards, including negative points from Curses. Highest total wins, with fewer turns breaking ties.",
+  "references": [
+    {
+      "title": "Dominion rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/dominion/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Poetry for Neanderthals",
+  "aliases": [],
+  "category": "party",
+  "players": "2–12",
+  "minutes": "15",
+  "age": 7,
+  "edition": "2020 base game",
+  "summary": "Players take turns describing words using only single-syllable words. Your team guesses before time runs out; saying a multi-syllable word earns a bonk and a point for the other team. The team with the higher score at the end wins.",
+  "setup": [
+    "Split into two teams and set the timer, cards and inflatable club.",
+    "Choose the first poet and set the score track."
+  ],
+  "firstTurn": "For “sunflower”, clue “yellow plant” using only one-syllable words while teammates guess.",
+  "tricky": [
+    "A compound word is forbidden if one part has multiple syllables.",
+    "The opposing team handles bonks and scoring according to the card rules."
+  ],
+  "win": "At the end of the agreed rounds, the higher-scoring team wins.",
+  "references": [
+    {
+      "title": "Poetry for Neanderthals rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/poetry-for-neanderthals/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

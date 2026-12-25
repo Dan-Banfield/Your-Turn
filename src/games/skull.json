@@ -1,0 +1,28 @@
+{
+  "name": "Skull",
+  "aliases": [],
+  "category": "party",
+  "players": "3–6",
+  "minutes": "15–45",
+  "age": 10,
+  "edition": "2011 edition",
+  "summary": "Players secretly place a flower or skull, then bid on how many flowers they can reveal. A challenger turns over that many discs without finding a skull. Win two successful challenges, or be the last player with a disc.",
+  "setup": [
+    "Give each player three flower discs and one skull disc.",
+    "Put the matching player mats in front of players."
+  ],
+  "firstTurn": "Place one disc face down; on a later turn, start a bid for how many flowers you can reveal without turning a skull.",
+  "tricky": [
+    "After bidding starts, players may raise the bid or pass; no more discs are placed.",
+    "A skull found in your own mat costs a disc at random; elsewhere you choose the disc lost."
+  ],
+  "win": "Win two challenges, or be the only player with discs remaining.",
+  "references": [
+    {
+      "title": "Skull rulebook (RulesPal)",
+      "url": "https://www.rulespal.com/skull/rulebook"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Hive",
+  "aliases": [
+    "Hive Pocket"
+  ],
+  "category": "two-player",
+  "players": "2",
+  "minutes": "20",
+  "age": 9,
+  "edition": "Standard Hive rules",
+  "summary": "Take turns placing or moving insect tiles while keeping the hive connected. Each insect moves in its own way, and the queen must be placed by your fourth turn. Surround the opposing queen completely to win.",
+  "setup": [
+    "Each player takes 11 tiles of one colour and keeps them ready.",
+    "Choose who starts; no board is needed."
+  ],
+  "firstTurn": "Start by putting a beetle in the middle. Your opponent places any one piece next to it. From your second placement onwards, put new insects next to your colour without touching theirs.",
+  "tricky": [
+    "Place your queen by your fourth turn. You cannot move pieces until you’ve placed her.",
+    "Never split the hive, even mid-move. Most pieces must be able to slide into place.",
+    "Queens slide one space, spiders exactly three, ants any distance. Beetles move one space and can climb. Grasshoppers jump a straight line of pieces to the first gap."
+  ],
+  "win": "Surround the opposing queen on all six sides with pieces of either colour to win. Surrounding both queens on the same move is a draw.",
+  "references": [
+    {
+      "title": "Hive rules",
+      "url": "https://www.gen42.com/wp-content/uploads/Hive-rules.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Spades",
+  "aliases": [
+    "Standard Spades"
+  ],
+  "category": "card",
+  "players": "4",
+  "minutes": "30–60",
+  "age": 10,
+  "edition": "Partnership Spades",
+  "summary": "Partners bid how many tricks they expect to take, then try to meet the combined contract. Spades are trumps and players must follow suit if able. Score bids and penalties over rounds; first team to the target wins.",
+  "setup": [
+    "Use a standard deck and deal 13 cards to each player.",
+    "Partners sit opposite; agree target score, commonly 500.",
+    "Each player bids a number of tricks, including zero."
+  ],
+  "firstTurn": "If you bid three tricks and your partner bids two, aim for five together. When clubs are led, play a club if you have one. If you have none, a spade can trump the trick.",
+  "tricky": [
+    "Highest spade wins the trick, or highest card of the led suit if no spade appears. Don’t lead spades until one has been played or you have only spades.",
+    "A nil bid earns 100 if you take no tricks and loses 100 if you take any. Your partner still needs to make their bid."
+  ],
+  "win": "Make your team bid for 10 points per trick bid plus one per extra trick. Miss it and lose 10 per trick bid instead. Every ten extra tricks accumulated cost 100. Aim for 500, with the higher score winning if both teams get there.",
+  "references": [
+    {
+      "title": "Pagat Spades",
+      "url": "https://www.pagat.com/auctionwhist/spades.html"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

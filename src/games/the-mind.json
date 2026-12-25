@@ -1,0 +1,29 @@
+{
+  "name": "The Mind",
+  "aliases": [],
+  "category": "card",
+  "players": "2–4",
+  "minutes": "15",
+  "age": 8,
+  "edition": "2018 edition",
+  "summary": "Players try to play numbered cards in ascending order without speaking or signalling. Each player holds a secret hand and must sense when their lowest card should go next. Clear all levels to win together, while managing limited lives.",
+  "setup": [
+    "Take one life per player and one shared throwing star. Play levels 1–12 with two people, 1–10 with three or 1–8 with four.",
+    "Shuffle all 100 number cards each level and deal everyone as many cards as the level number."
+  ],
+  "firstTurn": "Suppose you hold 3 on level one. Once everyone has focused and is ready, play it quickly. With 93 you might wait for everyone else to play first.",
+  "tricky": [
+    "Never signal your numbers or discuss timing. Anyone may request a pause to refocus.",
+    "If a number is played too early, lose one life and discard every lower card still held.",
+    "If everyone agrees, spend a throwing star to discard each player’s lowest card face up. Collect the rewards shown on completed levels."
+  ],
+  "win": "Clear all levels before losing all lives to win together.",
+  "references": [
+    {
+      "title": "The Mind rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/the-mind/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

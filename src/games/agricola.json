@@ -1,0 +1,31 @@
+{
+  "name": "Agricola",
+  "aliases": [
+    "Agricola Revised Edition"
+  ],
+  "category": "strategy",
+  "players": "1–4",
+  "minutes": "30–150",
+  "age": 12,
+  "edition": "Revised Edition",
+  "summary": "Grow a family farm by placing workers on action spaces to collect materials, plough fields, build rooms and raise animals. Each round adds a new action, and harvests require food. After 14 rounds, feed your family and score a balanced farm.",
+  "setup": [
+    "Place the main board and the round cards in order, then put food and goods on their marked accumulation spaces.",
+    "Give each player a farmyard board, 2 rooms, 2 family members, 15 fences, and 2 food.",
+    "Give each player 7 occupation cards and 7 minor improvement cards; keep or draft them as your edition's rules specify."
+  ],
+  "firstTurn": "Put one of your 2 family members on an open action space. For example, choose the Forest space to take all accumulated wood; no other player can use that space this round.",
+  "tricky": [
+    "At harvest, feed each family member and pay for newborns; missing food causes begging cards.",
+    "Crops and animals have capacity constraints."
+  ],
+  "win": "After round 14 harvest, score fields, pastures, grain, vegetables, animals, family, rooms and improvements; highest score wins.",
+  "references": [
+    {
+      "title": "Agricola rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/agricola/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

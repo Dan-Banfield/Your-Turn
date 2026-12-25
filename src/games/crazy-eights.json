@@ -1,0 +1,30 @@
+{
+  "name": "Crazy Eights",
+  "aliases": [
+    "Crazy 8s"
+  ],
+  "category": "card",
+  "players": "2–7",
+  "minutes": "15–30",
+  "age": 5,
+  "edition": "Standard Crazy Eights",
+  "summary": "Discard cards that match the pile’s rank or suit, and use eights to change the suit. Draw when you cannot play. The first player to empty their hand wins the hand.",
+  "setup": [
+    "Shuffle a standard 52-card deck. Deal five cards each and stack the rest face down.",
+    "Flip one card to start the discard pile. If it’s an 8, bury it in the deck and flip another."
+  ],
+  "firstTurn": "With the 6 of clubs showing, you can play any club, another 6, or an 8. Play the 8 and call “hearts” to make the next player match hearts.",
+  "tricky": [
+    "After an 8 you must match the named suit or play another 8.",
+    "Draw until you can play or the stock is empty. Pass if stuck with an empty stock. Drawing only once is a house rule."
+  ],
+  "win": "First out wins; for multi-hand scoring, opponents count remaining cards with eights worth 50 and other cards face value (faces 10).",
+  "references": [
+    {
+      "title": "Bicycle Cards Crazy Eights",
+      "url": "https://bicyclecards.com/how-to-play/crazy-eights/"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

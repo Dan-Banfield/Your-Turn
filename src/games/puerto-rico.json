@@ -1,0 +1,31 @@
+{
+  "name": "Puerto Rico",
+  "aliases": [
+    "Puerto Rico board game"
+  ],
+  "category": "strategy",
+  "players": "3–5",
+  "minutes": "90–150",
+  "age": 12,
+  "edition": "2014 edition",
+  "summary": "Take roles to build plantations, produce goods, ship cargo and develop San Juan. The chooser of each role gets a small privilege, and everyone else follows the role action. End the game when colonists, victory points or buildings run out; most points wins.",
+  "setup": [
+    "Give each player a player board and starting doubloons; lay out plantations, buildings, goods, colonists, and victory chips.",
+    "Choose the starting plantation tiles according to player count and give the first player the Governor card.",
+    "Place role cards in the centre and set ships and trading house as instructed."
+  ],
+  "firstTurn": "Choose one role card, such as Settler, take its chooser privilege, and let everyone choose a plantation tile in turn. The other players also get the Settler action, without the privilege.",
+  "tricky": [
+    "Only the Captain ships goods, and each ship holds one kind.",
+    "During Captain, players must ship if able and discard goods they cannot ship."
+  ],
+  "win": "At game end add victory point chips and building points, including bonuses; highest total wins.",
+  "references": [
+    {
+      "title": "Puerto Rico rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/puerto-rico/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

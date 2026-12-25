@@ -1,0 +1,33 @@
+{
+  "name": "Ransom Notes",
+  "aliases": [],
+  "category": "party",
+  "players": "3–6",
+  "minutes": "30–90",
+  "age": 15,
+  "edition": "Original base game",
+  "summary": "Use your word magnets to make a funny answer to a prompt, then read it aloud. Spin the box to pick a judge who awards the prompt card to their favourite answer. Collect five cards first to win.",
+  "setup": [
+    "Give everyone a metal tray and about 75 word magnets. Turn your words face up so you can scan them quickly.",
+    "Put the prompt deck and the box bottom containing the spare magnets in the middle."
+  ],
+  "firstTurn": "If the prompt asks why you’re late, try a reply like “my bicycle fell in love”. Use only your own magnets and turn your tray face down when you finish.",
+  "tricky": [
+    "Everyone writes, including the reader. Allow about 60–90 seconds. The last person to finish reads first.",
+    "Spin the box after everyone has read their note. The Judge end points to the judge, who can choose their own answer unless everyone else vetoes it.",
+    "Clear used words into the lid and replenish from the box bottom."
+  ],
+  "win": "The judge awards the prompt card to the winner of each round. The first player to hold five wins.",
+  "references": [
+    {
+      "title": "How to play (Very Special Games)",
+      "url": "https://www.veryspecialgames.com/pages/ransom-notes-base-game"
+    },
+    {
+      "title": "Base game rulebook (RulesPal)",
+      "url": "https://www.rulespal.com/ransom-notes/rulebook"
+    }
+  ],
+  "verified": true,
+  "adult": true
+}

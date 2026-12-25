@@ -1,0 +1,29 @@
+{
+  "name": "Yahtzee",
+  "aliases": [],
+  "category": "family",
+  "players": "1+",
+  "minutes": "30",
+  "age": 8,
+  "edition": "Classic edition (Hasbro)",
+  "summary": "Roll five dice up to three times on your turn and enter the result in an unused score box. Fill the upper section and combinations such as full house, straights and five of a kind. Highest total after 13 turns wins.",
+  "setup": [
+    "Give each player a score sheet and pencil; set five dice and the shaker out.",
+    "Choose a starting player."
+  ],
+  "firstTurn": "For example, roll 2, 2, 3, 5, 6, keep the pair of 2s and reroll the other three dice.",
+  "tricky": [
+    "You must fill one box each turn, even if you score zero.",
+    "A Yahtzee bonus and joker rules apply after scoring a five of a kind; use the score sheet instructions.",
+    "Upper-section bonus threshold is 63 points in the classic game."
+  ],
+  "win": "After everyone fills all 13 categories, add bonuses; highest total wins.",
+  "references": [
+    {
+      "title": "Yahtzee rules",
+      "url": "https://www.hasbro.com/common/instruct/yahtzee.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

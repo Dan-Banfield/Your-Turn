@@ -1,0 +1,29 @@
+{
+  "name": "Sequence",
+  "aliases": [],
+  "category": "family",
+  "players": "2–12",
+  "minutes": "30",
+  "age": 7,
+  "edition": "Classic edition (Jax)",
+  "summary": "Play a card and place a chip on a matching space on the board. Build an unbroken sequence of five chips, using jacks for special placement or removal. Meet the sequence target for your player count to win.",
+  "setup": [
+    "Lay out the board and give each player or team its coloured chips.",
+    "Shuffle and deal cards according to the player-count chart; put the rest face down."
+  ],
+  "firstTurn": "For example, play the 7 of hearts, place a chip on either open 7 of hearts square, then draw a card.",
+  "tricky": [
+    "Two-eyed jacks are wild and place a chip anywhere open; one-eyed jacks remove an opponent chip, except from a completed sequence.",
+    "The four corner spaces are free and count for everyone.",
+    "For 2 players/teams need two sequences; for 3 need one."
+  ],
+  "win": "Complete the number of sequences required for your player or team count.",
+  "references": [
+    {
+      "title": "Sequence rules (Board Games Wizard)",
+      "url": "https://www.boardgameswizard.com/wp-content/uploads/2020/03/Sequence-Rules-PDF.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

@@ -1,0 +1,31 @@
+{
+  "name": "The Fox in the Forest",
+  "aliases": [
+    "Fox in the Forest"
+  ],
+  "category": "two-player",
+  "players": "2",
+  "minutes": "30",
+  "age": 10,
+  "edition": "Renegade Game Studios edition",
+  "summary": "Play a trick-taking game with special powers on odd numbered cards. Follow the led suit if you can, and use trump to take tricks. Win enough tricks to score, but avoid taking too many.",
+  "setup": [
+    "Shuffle the 33-card deck and deal 13 cards to each player.",
+    "Turn the next card face up to set trump; place it under the draw pile."
+  ],
+  "firstTurn": "For example, if hearts are led and you hold a heart, play a heart; if not, you may play a trump card.",
+  "tricky": [
+    "Trump beats the led suit; otherwise highest card in led suit wins.",
+    "Odd numbered cards trigger their ability when played.",
+    "Taking 10 or more tricks scores zero for that round."
+  ],
+  "win": "First to 21 points wins; score each round by the number of tricks won using the scoring chart.",
+  "references": [
+    {
+      "title": "The Fox in the Forest rules",
+      "url": "https://renegadegamestudios.com/content/File%20Storage%20for%20site/Rulebooks/Fox%20in%20the%20Forest/FitFDeluxe%20Rulebook_WEB.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

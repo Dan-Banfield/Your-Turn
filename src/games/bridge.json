@@ -1,0 +1,31 @@
+{
+  "name": "Bridge",
+  "aliases": [
+    "Contract Bridge",
+    "Rubber Bridge"
+  ],
+  "category": "card",
+  "players": "4",
+  "minutes": "30–120",
+  "age": 12,
+  "edition": "Rubber bridge",
+  "summary": "Bid with your partner to set a target number of tricks and choose a trump suit or no trumps. Follow the suit led whenever you can, with the highest trump or otherwise the highest card of the led suit winning each trick. Score the most points across the rubber to win.",
+  "setup": [
+    "Use a standard 52-card deck; deal 13 cards to each player.",
+    "Partners sit opposite; conduct an auction clockwise, with bids naming level and strain."
+  ],
+  "firstTurn": "A final bid of two hearts promises eight tricks with hearts as trumps. The player to declarer’s left leads one card. Declarer’s partner lays their cards face up for declarer to play.",
+  "tricky": [
+    "Start with the dealer. Bid higher or pass, with doubles and redoubles also possible. Three passes after a bid end the auction. If all four pass immediately, redeal.",
+    "The first partner who named the winning suit becomes declarer. Their partner is dummy and plays only as directed."
+  ],
+  "win": "Making a contract earns points below the line for tricks bid above six. Clubs and diamonds pay 20 each, hearts and spades 30, no trumps 40 then 30. At 100 below the line you win a game. Two games finish the rubber. Include bonuses and penalties to find the highest total.",
+  "references": [
+    {
+      "title": "Pagat Bridge",
+      "url": "https://www.pagat.com/auctionwhist/bridge.html"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

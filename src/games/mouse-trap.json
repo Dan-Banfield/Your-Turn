@@ -1,0 +1,30 @@
+{
+  "name": "Mouse Trap",
+  "aliases": [],
+  "category": "family",
+  "players": "2–4",
+  "minutes": "30",
+  "age": 6,
+  "edition": "Classic edition (Hasbro)",
+  "summary": "Race around the board collecting cheese while the mouse trap contraption threatens to catch a mouse. Roll, move and follow the space you land on, using traps and tunnels when directed. Be first to collect six cheese wedges to win.",
+  "setup": [
+    "Assemble the trap on the board using the numbered pieces in the current edition.",
+    "Give each player a mouse and one cheese wedge; place each mouse and two bonus wedges on Start.",
+    "Place the remaining cheese wedges in a stash and put the die nearby."
+  ],
+  "firstTurn": "For example, roll a 3 and move three spaces, then do what the space says, such as collecting cheese.",
+  "tricky": [
+    "A player who lands on a launch-the-trap space chooses a mouse for the Cheesy Danger Zone; if caught, take a cheese wedge from them.",
+    "The first player to complete a circuit takes the two bonus wedges from Start.",
+    "Matching coloured tunnel ends are required to use a tunnel."
+  ],
+  "win": "First to collect six cheese wedges wins.",
+  "references": [
+    {
+      "title": "Mouse Trap rules",
+      "url": "https://assets-us-01.kc-usercontent.com:443/500e0a65-283d-00ef-33b2-7f1f20488fe2/03ec0f3a-213c-43fe-adc9-2e712f97f795/66e6f0b593926874ac966ac1fd5904fb.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Cluedo",
+  "aliases": [
+    "Clue"
+  ],
+  "category": "family",
+  "players": "3–6",
+  "minutes": "45",
+  "age": 8,
+  "edition": "Classic edition (Hasbro)",
+  "summary": "Solve the murder by identifying the suspect, weapon and room hidden in the case file. Move through rooms and make a suggestion when you enter one. Make a correct accusation to win.",
+  "setup": [
+    "Put one suspect, one weapon and one room card secretly in the case file.",
+    "Shuffle and deal the remaining cards; each player marks their own cards on a detective sheet.",
+    "Place suspects and weapons on their starting spaces and choose a token."
+  ],
+  "firstTurn": "For example, after entering the Kitchen, say “I suspect Miss Scarlet with the candlestick in the Kitchen” and let opponents try to disprove it.",
+  "tricky": [
+    "A suggestion names the room you are currently in.",
+    "Only the first opponent clockwise who can disprove must show one matching card privately.",
+    "An incorrect accusation ends your ability to win, but you continue showing cards."
+  ],
+  "win": "Accurately accuse the three case-file cards.",
+  "references": [
+    {
+      "title": "Cluedo rules",
+      "url": "https://assets-us-01.kc-usercontent.com:443/500e0a65-283d-00ef-33b2-7f1f20488fe2/519db278-917d-41d4-b0f9-23e255d32245/5c28906c0ce2d9e999519282487723f5.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Bananagrams",
+  "aliases": [],
+  "category": "family",
+  "players": "2–8",
+  "minutes": "15",
+  "age": 7,
+  "edition": "Classic edition (Bananagrams)",
+  "summary": "Everyone builds their own connected crossword from letter tiles at the same time. Call “Peel” when you use all your letters, and everyone takes another tile. Use the final tile and call “Bananas” to win if your grid is valid.",
+  "setup": [
+    "Put all tiles face down in the bunch.",
+    "For 2–4 players take 21 tiles each; for 5–6 take 15; for 7–8 take 11."
+  ],
+  "firstTurn": "For example, arrange your tiles into a connected word grid such as CAT crossing TEN, then call “Peel” when all your letters are used.",
+  "tricky": [
+    "You may rearrange your own grid at any time.",
+    "Call “Dump” to return one unwanted tile and take three new tiles.",
+    "Proper nouns, abbreviations and misspellings are not allowed in the standard rules."
+  ],
+  "win": "When fewer tiles remain than players, first to use all tiles calls “Bananas”; verify their words to win.",
+  "references": [
+    {
+      "title": "Bananagrams rules (Board Games Wizard)",
+      "url": "https://www.boardgameswizard.com/wp-content/uploads/2020/03/Bananagrams-Rules.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

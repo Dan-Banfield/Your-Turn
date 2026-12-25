@@ -1,0 +1,28 @@
+{
+  "name": "Just One",
+  "aliases": [],
+  "category": "party",
+  "players": "3–7",
+  "minutes": "20",
+  "age": 8,
+  "edition": "2020 edition",
+  "summary": "Everyone but the active guesser writes one-word clues for a secret word. Matching clues are removed before the guesser sees the rest. Correct guesses score cards for the group; aim for as many as possible across 13 cards.",
+  "setup": [
+    "Choose 13 cards unseen as the score pile; give each player an erasable board and pen.",
+    "Choose an active guesser and reveal a card number to the other players."
+  ],
+  "firstTurn": "For the secret word “apple”, players might write clues; remove any matching clues before showing the remaining ones to the guesser.",
+  "tricky": [
+    "Clues must be one word; translations, sounds-like clues and invented words are invalid.",
+    "The guesser gets one guess and may pass."
+  ],
+  "win": "Score one card for each correct guess; the group aims to score 13.",
+  "references": [
+    {
+      "title": "Just One rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/just-one/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

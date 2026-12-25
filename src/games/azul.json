@@ -1,0 +1,31 @@
+{
+  "name": "Azul",
+  "aliases": [
+    "Azul: Stained Glass of Sintra"
+  ],
+  "category": "strategy",
+  "players": "2–4",
+  "minutes": "30–45",
+  "age": 8,
+  "edition": "Azul base game",
+  "summary": "Draft coloured tiles from factories into pattern lines on your player board. Move one tile from each completed line to the matching wall space and score adjacent tiles. End the game when a player completes a horizontal wall row; the highest score wins.",
+  "setup": [
+    "Give each player a wall board and scoring marker; set every marker to 0.",
+    "Use 5 factories for 2 players, 7 for 3, or 9 for 4; put 4 tiles on each.",
+    "Place the first-player marker in the centre and keep the remaining tiles in the bag."
+  ],
+  "firstTurn": "Take every blue tile from one factory and move its other tiles to the centre. Put the blue tiles into one pattern line that has room and is empty or already blue.",
+  "tricky": [
+    "A pattern line may hold only one colour and cannot exceed its capacity.",
+    "Excess tiles go to the floor line and lose points."
+  ],
+  "win": "Finish the wall phase when at least one horizontal row is full. Add 2 per full row, 7 per full column and 10 per complete colour. Most points wins, with more full rows breaking a tie.",
+  "references": [
+    {
+      "title": "Azul rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/azul/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

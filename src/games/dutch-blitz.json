@@ -1,0 +1,28 @@
+{
+  "name": "Dutch Blitz",
+  "aliases": [],
+  "category": "card",
+  "players": "2–4",
+  "minutes": "15",
+  "age": 8,
+  "edition": "Original edition",
+  "summary": "Race to play cards onto shared piles, building each colour from 1 to 10. Empty your Blitz pile to end the hand and score a point for each card you played to the centre. Aim for 75 points, but beware the penalty for leftover Blitz cards.",
+  "setup": [
+    "Take a 40-card deck with a unique back design and shuffle it.",
+    "Lay out three face-up Post cards (five in a two-player game), then stack ten cards face up as your Blitz pile. Hold the rest face down."
+  ],
+  "firstTurn": "Place a 1 on an empty centre pile, then build that same colour upward as players race.",
+  "tricky": [
+    "Fill an empty Post space with the top Blitz card. Build Post piles down, alternating boy and girl designs.",
+    "Turn cards from your hand three at a time onto the Wood pile. Only the top card is available."
+  ],
+  "win": "Call “Blitz!” when your Blitz pile empties. Score one per card you played to the centre minus two per remaining Blitz card. At 75 or more, the highest total wins.",
+  "references": [
+    {
+      "title": "Dutch Blitz rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/dutch-blitz/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

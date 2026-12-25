@@ -1,0 +1,28 @@
+{
+  "name": "Taboo",
+  "aliases": [],
+  "category": "party",
+  "players": "4–10",
+  "minutes": "20–30",
+  "age": 13,
+  "edition": "2020 edition",
+  "summary": "Give clues so your team guesses a target word without saying any of its taboo words. The opposing team watches and buzzes illegal clues while the timer runs. Score a point for each correct word; the team with the most points wins.",
+  "setup": [
+    "Split into two teams and set out cards, buzzer and timer.",
+    "Choose a clue giver for the first team."
+  ],
+  "firstTurn": "For the target “bicycle”, describe it without saying any of the forbidden words printed beneath it.",
+  "tricky": [
+    "Word forms, sounds and gestures are restricted by the edition’s card rules.",
+    "A buzzed taboo word gives the opponents the card/point specified by the edition."
+  ],
+  "win": "Higher score after equal turns wins.",
+  "references": [
+    {
+      "title": "Taboo rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/taboo/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

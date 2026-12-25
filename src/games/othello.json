@@ -1,0 +1,31 @@
+{
+  "name": "Othello",
+  "aliases": [
+    "Reversi"
+  ],
+  "category": "family",
+  "players": "2",
+  "minutes": "20",
+  "age": 8,
+  "edition": "Othello standard rules",
+  "summary": "Place a disc to bracket one or more opposing discs in a straight line, then flip the bracketed discs to your colour. Every move must flip at least one disc. The player with more discs when neither can move wins.",
+  "setup": [
+    "Put four discs in the centre: two of each colour diagonally opposite.",
+    "Choose a colour; black moves first."
+  ],
+  "firstTurn": "For example, put a black disc beside a white line with another black disc at its far end, then flip the trapped whites.",
+  "tricky": [
+    "Flip all opponent discs bracketed by your new disc in every direction.",
+    "If you have no legal move, pass; if neither player can move, the game ends.",
+    "The board can finish with empty squares."
+  ],
+  "win": "Count discs on the board; most discs wins.",
+  "references": [
+    {
+      "title": "Othello rules",
+      "url": "https://www.worldothello.org/about/about-othello/othello-rules/official-rules/english"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

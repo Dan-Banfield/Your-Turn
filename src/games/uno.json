@@ -1,0 +1,29 @@
+{
+  "name": "UNO",
+  "aliases": [],
+  "category": "card",
+  "players": "2–10",
+  "minutes": "30",
+  "age": 7,
+  "edition": "Classic UNO deck",
+  "summary": "Play a card matching the top discard’s colour, number or symbol, or draw one if you can’t play. Action cards can skip a turn, reverse play or make someone draw cards. Call “UNO!” when you have one card left and play it first to win the round.",
+  "setup": [
+    "Shuffle and deal seven cards to each player.",
+    "Turn over a draw pile card to start the discard pile; if it is an action card, follow the printed opening rule."
+  ],
+  "firstTurn": "If the top card is a blue 6, play a red 6 to switch the colour to red. The next player can match red or 6, or play a legal wild card.",
+  "tricky": [
+    "You can play the card you just drew if it fits. You can’t play a different card after drawing.",
+    "Stacking draw cards is a house rule. The next player draws the penalty and loses their turn.",
+    "You can play Wild Draw Four only if you have no card matching the current colour."
+  ],
+  "win": "The first player out scores the cards left in everyone else’s hands. Count number cards at face value, action cards as 20 and wilds as 50. Play rounds until someone reaches 500 points.",
+  "references": [
+    {
+      "title": "UNO Card Game Instructions (Mattel, 42001)",
+      "url": "https://service.mattel.com/instruction_sheets/42001pr.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

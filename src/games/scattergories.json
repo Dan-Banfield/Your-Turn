@@ -1,0 +1,28 @@
+{
+  "name": "Scattergories",
+  "aliases": [],
+  "category": "party",
+  "players": "2–6",
+  "minutes": "30",
+  "age": 13,
+  "edition": "2013 edition",
+  "summary": "Roll a letter and race to fill category lists with answers beginning with it. Unique valid answers score points; matching answers do not. The player with the most points after the agreed rounds wins.",
+  "setup": [
+    "Give everyone a category list, answer sheet and pencil.",
+    "Set the timer and choose a letter with the die."
+  ],
+  "firstTurn": "If the letter is B and the category is fruit, write “banana” before the timer ends.",
+  "tricky": [
+    "Proper names count only when the first name or word begins with the letter, per the edition rules.",
+    "Answers that match another player’s answer score no points."
+  ],
+  "win": "Highest total after the rounds wins.",
+  "references": [
+    {
+      "title": "Scattergories rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/scattergories/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

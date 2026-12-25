@@ -1,0 +1,28 @@
+{
+  "name": "Catch Phrase",
+  "aliases": [],
+  "category": "party",
+  "players": "4+",
+  "minutes": "15",
+  "age": 12,
+  "edition": "Electronic game edition",
+  "summary": "Teams race to get teammates to say the displayed word or phrase using clues. Pass the device quickly and avoid saying the answer or part of it. The team holding the device when the timer buzzes loses the round.",
+  "setup": [
+    "Split into two teams and start the electronic timer/device.",
+    "Choose the first team and confirm the device is set to the 7-point game."
+  ],
+  "firstTurn": "If the phrase is “ice cream”, say “a cold dessert in a cone” and pass the device as soon as teammates guess.",
+  "tricky": [
+    "You may pass a difficult phrase, but pass promptly.",
+    "Do not press pass after the buzzer; follow the device’s scoring prompt."
+  ],
+  "win": "The first team to reach 7 points wins.",
+  "references": [
+    {
+      "title": "Catch Phrase rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/catch-phrase/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

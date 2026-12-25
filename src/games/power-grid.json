@@ -1,0 +1,32 @@
+{
+  "name": "Power Grid",
+  "aliases": [
+    "Funkenschlag",
+    "Power Grid board game"
+  ],
+  "category": "strategy",
+  "players": "2–6",
+  "minutes": "120",
+  "age": 12,
+  "edition": "Recharged edition",
+  "summary": "Bid for power plants, buy fuel and build a network of cities. Power plants determine how many connected cities you can supply each round. When a player builds the trigger number of cities, finish the round; most supplied cities wins.",
+  "setup": [
+    "Choose connected map regions according to player count; remove the unused regions.",
+    "Set out the resource market, shuffled power plant deck, and the starting power-plant market; each player takes 50 Elektro and houses.",
+    "Place each player's starting house in the first city, following the setup rules for player order."
+  ],
+  "firstTurn": "Bid on a power plant in the current market. For example, if the plant costs 5 and no one outbids you, pay at least 5 Elektro; buying a plant ends your chance to bid this round.",
+  "tricky": [
+    "The market order and player order change each round.",
+    "A plant can store only the fuel indicated, and cities can contain multiple player houses according to step rules."
+  ],
+  "win": "When the end trigger is reached, compare cities actually powered in the final bureaucracy; highest count wins.",
+  "references": [
+    {
+      "title": "Power Grid rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/power-grid/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

@@ -1,0 +1,28 @@
+{
+  "name": "KerPlunk",
+  "aliases": [],
+  "category": "family",
+  "players": "2–4",
+  "minutes": "20",
+  "age": 5,
+  "edition": "Classic edition (Mattel)",
+  "summary": "Build a web of sticks through the tower and pour marbles on top. On your turn pull one stick, trying not to let marbles fall. The player with the fewest fallen marbles wins.",
+  "setup": [
+    "Assemble the tower and tray; weave sticks through the holes to form a web.",
+    "Pour all marbles into the top of the tower."
+  ],
+  "firstTurn": "For example, pull one stick from a lower level and let any marbles it supports fall into your tray.",
+  "tricky": [
+    "Marbles that fall into your tray stay there.",
+    "If a marble drops during your turn, it counts for you even if caused by a different stick."
+  ],
+  "win": "After all marbles fall, the player with the fewest in their tray wins.",
+  "references": [
+    {
+      "title": "KerPlunk rules",
+      "url": "https://service.mattel.com/instruction_sheets/52563.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

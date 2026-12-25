@@ -1,0 +1,31 @@
+{
+  "name": "Guess Who?",
+  "aliases": [
+    "Guess Who"
+  ],
+  "category": "family",
+  "players": "2",
+  "minutes": "15",
+  "age": 6,
+  "edition": "Classic edition (Hasbro)",
+  "summary": "Ask yes-or-no questions to work out which face your opponent secretly chose. Flip down faces that cannot match the answer. Correctly name the mystery person to win.",
+  "setup": [
+    "Each player opens a frame and raises all character faces.",
+    "Shuffle the mystery cards and each draw one without showing it."
+  ],
+  "firstTurn": "For example, ask “Does your person wear glasses?” and flip down every face that cannot fit the answer.",
+  "tricky": [
+    "Questions must be answerable yes or no.",
+    "A wrong final guess loses the game.",
+    "Some editions have different character sets and special cards."
+  ],
+  "win": "Correctly identify your opponent’s mystery character first.",
+  "references": [
+    {
+      "title": "Guess Who? rules",
+      "url": "https://www.hasbro.com/common/instruct/guesswho.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

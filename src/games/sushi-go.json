@@ -1,0 +1,29 @@
+{
+  "name": "Sushi Go!",
+  "aliases": [],
+  "category": "card",
+  "players": "2–5",
+  "minutes": "15",
+  "age": 8,
+  "edition": "2013 edition",
+  "summary": "Choose a card from your hand and pass the rest around the table. Build combinations of sushi for points across three rounds. The player with the most points after pudding scoring wins.",
+  "setup": [
+    "Shuffle the full deck, including puddings. For two, three, four or five players, deal ten, nine, eight or seven cards each respectively.",
+    "Set the remaining deck aside for later rounds. Leave room in front of you for your menu."
+  ],
+  "firstTurn": "Choose a tempura card from your hand, reveal it with everyone else, and pass the remaining cards left.",
+  "tricky": [
+    "Two tempura score 5 and three sashimi score 10. Incomplete sets score nothing.",
+    "Wasabi triples the next nigiri. Chopsticks let you take two cards later, returning the chopsticks to the passing hand.",
+    "Keep pudding across rounds. Most pudding earns 6 points and fewest loses 6 (no deduction with two players). Split tied points, rounding down."
+  ],
+  "win": "Highest total after three rounds wins.",
+  "references": [
+    {
+      "title": "Sushi Go! rules (Gamewright)",
+      "url": "https://gamewright.com/pdfs/Rules/SushiGoTM-RULES.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

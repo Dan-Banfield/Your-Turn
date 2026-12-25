@@ -1,0 +1,310 @@
+---
+import Layout from '../../components/Layout.astro'
+import Icon from '../../components/Icon.astro'
+import { games } from '../../lib/data'
+import { artwork, categories, type Guide } from '../../lib/catalog'
+export function getStaticPaths() {
+  return games.map((game) => ({ params: { slug: game.slug }, props: { game } }))
+}
+interface Props {
+  game: Guide
+}
+const { game }: Props = Astro.props
+const sections = [
+  ['box', 'Set it up', game.setup],
+  ['dice', 'Your first turn', game.firstTurn],
+  ['question', 'Tricky rules', game.tricky],
+  ['trophy', 'How to win', game.win],
+  ['book', 'Full rules', null],
+] as const
+---
+
+<Layout
+  title={game.name + ' rules in 30 seconds'}
+  description={game.summary}
+  slug={game.slug}
+>
+  <article>
+    <div class="tools">
+      <a class="line" href={'/?browse=' + game.category + '#library'}>
+        <Icon name="back" />
+        {categories[game.category]}
+      </a>
+      <button class="btn" id="share">
+        <Icon name="share" size={18} />
+        <span>Share</span>
+      </button>
+    </div>
+    <div id="fallback" hidden>
+      <label>
+        Copy this link <input readonly />
+      </label>
+    </div>
+    <section class="sheet">
+      <div class="intro">
+        <div>
+          {game.adult && <strong>Adult game</strong>}
+          <h1>{game.name}</h1>
+          <div class="stats">
+            <span>
+              <Icon name="players" />
+              {game.players} players
+            </span>
+            <span>
+              <Icon name="clock" />
+              {game.minutes} min
+            </span>
+            <span>Ages {game.age}+</span>
+          </div>
+        </div>
+        <img
+          src={'/art/' + artwork(game) + '.svg'}
+          alt=""
+          width="160"
+          height="105"
+        />
+      </div>
+      <div class="summary">
+        <h2>The 30-second explanation</h2>
+        <p>{game.summary}</p>
+      </div>
+      {sections.map(([icon, title, body]) => (
+        <details>
+          <summary>
+            <Icon name={icon} size={24} />
+            {title}
+            <Icon name="plus" />
+          </summary>
+          <div class="body">
+            {!body ? (
+              <>
+                <p>{game.edition}</p>
+                {game.references.map((ref) => (
+                  <a href={ref.url} target="_blank" rel="noopener noreferrer">
+                    {ref.title} ↗
+                  </a>
+                ))}
+                {!game.verified && (
+                  <p class="note">
+                    This guide still needs a rules check. Consult your edition
+                    for details.
+                  </p>
+                )}
+              </>
+            ) : Array.isArray(body) ? (
+              icon === 'box' ? (
+                <ol>
+                  {body.map((t) => (
+                    <li>{t}</li>
+                  ))}
+                </ol>
+              ) : (
+                <ul>
+                  {body.map((t) => (
+                    <li>{t}</li>
+                  ))}
+                </ul>
+              )
+            ) : (
+              <p>{body}</p>
+            )}
+          </div>
+        </details>
+      ))}
+    </section>
+    <p class="edition">{game.edition}</p>
+  </article>
+</Layout>
+<script>
+  const share = document.querySelector<HTMLButtonElement>('#share')!
+  const label = share.querySelector('span')!
+  label.setAttribute('aria-live', 'polite')
+  share.onclick = async () => {
+    const url = location.origin + location.pathname
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: document.title, url })
+        return
+      } catch (error) {
+        if (error instanceof Error && error.name === 'AbortError') return
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(url)
+      label.textContent = 'Link copied!'
+      setTimeout(() => (label.textContent = 'Share'), 2500)
+    } catch {
+      const fallback = document.querySelector<HTMLElement>('#fallback')!
+      fallback.hidden = false
+      const input = fallback.querySelector('input')!
+      input.value = url
+      input.select()
+    }
+  }
+</script>
+<style>
+  article {
+    max-width: 780px;
+    margin: 34px auto;
+  }
+  .tools,
+  .intro,
+  .stats,
+  .stats span,
+  summary {
+    display: flex;
+    align-items: center;
+  }
+  .tools,
+  .intro {
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .tools {
+    margin-bottom: 20px;
+  }
+  #share {
+    background: white;
+    padding: 8px 17px;
+    min-height: 42px;
+  }
+  .sheet {
+    background: #fffefa;
+    border: 3px solid;
+    border-radius: 26px;
+    box-shadow: 5px 6px var(--ink);
+    overflow: hidden;
+  }
+  .intro {
+    padding: 24px 34px;
+    background: #ffdf72;
+  }
+  h1 {
+    font-size: clamp(40px, 5vw, 64px);
+    overflow-wrap: anywhere;
+  }
+  .stats {
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-top: 14px;
+    font-size: 16px;
+    font-weight: 800;
+  }
+  .stats span {
+    gap: 6px;
+  }
+  strong {
+    display: inline-block;
+    background: var(--ink);
+    color: white;
+    border-radius: 20px;
+    padding: 2px 9px;
+    font-size: 14px;
+    margin-bottom: 6px;
+  }
+  .summary {
+    padding: 28px 34px;
+    border-top: var(--outline);
+  }
+  h2 {
+    font-size: 26px;
+    margin-bottom: 12px;
+  }
+  .summary p {
+    font-size: 21px;
+    line-height: 1.55;
+  }
+  details {
+    border-top: 2px solid var(--ink);
+  }
+  summary {
+    gap: 15px;
+    padding: 17px 34px;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 850;
+    list-style: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  summary:hover,
+  details[open] summary {
+    background: #fff4d3;
+  }
+  summary:focus-visible {
+    outline-offset: -5px;
+  }
+  summary :global(.plus) {
+    margin-left: auto;
+  }
+  details[open] :global(.plus) {
+    transform: rotate(45deg);
+  }
+  .body {
+    padding: 16px 34px 24px;
+    line-height: 1.6;
+  }
+  ul,
+  ol {
+    padding-left: 24px;
+    margin: 0;
+  }
+  li + li,
+  .note {
+    margin-top: 8px;
+  }
+  .body a {
+    display: block;
+    color: #214dad;
+    text-decoration: underline;
+    margin-top: 8px;
+  }
+  .edition,
+  .note {
+    font-size: 14px;
+    color: #515668;
+  }
+  .edition {
+    text-align: center;
+    margin-top: 24px;
+  }
+  #fallback {
+    margin-bottom: 14px;
+  }
+  @media (max-width: 650px) {
+    article {
+      margin: 23px auto;
+    }
+    .intro img {
+      display: none;
+    }
+    .intro,
+    .summary,
+    .body {
+      padding: 18px;
+    }
+    .stats {
+      gap: 10px;
+      font-size: 14px;
+    }
+    h1 {
+      font-size: 36px;
+    }
+    h2 {
+      font-size: 22px;
+    }
+    .summary p {
+      font-size: 18px;
+      line-height: 1.45;
+    }
+    summary {
+      padding: 15px 18px;
+      font-size: 18px;
+    }
+    .sheet {
+      border-radius: 20px;
+      box-shadow: 3px 4px var(--ink);
+    }
+  }
+</style>

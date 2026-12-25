@@ -1,0 +1,29 @@
+{
+  "name": "Jenga",
+  "aliases": [],
+  "category": "family",
+  "players": "1+",
+  "minutes": "20",
+  "age": 8,
+  "edition": "Classic Jenga (Hasbro)",
+  "summary": "Take one wooden block from the tower and place it on top without bringing the tower down. Players take turns using one hand at a time. The last player to complete a turn before the tower falls wins.",
+  "setup": [
+    "Stack 54 blocks in layers of three, alternating each layer’s direction.",
+    "Use a flat, stable surface and build the tower with the stacking sleeve if supplied."
+  ],
+  "firstTurn": "For example, slide out a loose middle block with one hand and place it across the top layer.",
+  "tricky": [
+    "Only one hand may touch the tower at a time.",
+    "You may touch blocks to find a loose one, but restore displaced blocks before choosing another.",
+    "Complete your turn by placing a block and waiting ten seconds; if it falls then, you lose."
+  ],
+  "win": "The player immediately before the player who makes the tower fall wins.",
+  "references": [
+    {
+      "title": "Jenga rules",
+      "url": "https://www.hasbro.com/common/instruct/jenga.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

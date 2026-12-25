@@ -1,0 +1,29 @@
+{
+  "name": "Santorini",
+  "aliases": [],
+  "category": "two-player",
+  "players": "2–3",
+  "minutes": "15–20",
+  "age": 8,
+  "edition": "Roxley Games base game",
+  "summary": "Move one worker to an adjacent space and build one level on an adjacent space. Race to stand on a third-level building to win. God powers add asymmetric exceptions, so learn the base game before adding them.",
+  "setup": [
+    "Place the 5×5 board between players and give each two workers.",
+    "Place workers on empty spaces; use the base rules without god powers for the first game."
+  ],
+  "firstTurn": "For example, move your worker one space onto a level-one building, then build one level on an adjacent empty space.",
+  "tricky": [
+    "Workers cannot move onto a dome or climb more than one level.",
+    "A worker cannot move and build on the same space in a turn.",
+    "With god powers, the card text overrides base rules."
+  ],
+  "win": "Move a worker onto a level-three space to win.",
+  "references": [
+    {
+      "title": "Santorini rules",
+      "url": "https://cdn.shopify.com/s/files/1/0246/2190/8043/files/Santorini_-_Rulebook_-_Print_-_2017.02.05_WEB.pdf?v=1702056099"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

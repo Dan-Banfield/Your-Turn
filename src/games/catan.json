@@ -1,0 +1,32 @@
+{
+  "name": "Catan",
+  "aliases": [
+    "The Settlers of Catan",
+    "Settlers"
+  ],
+  "category": "strategy",
+  "players": "3–4",
+  "minutes": "60–90",
+  "age": 10,
+  "edition": "Base game, 5th edition",
+  "summary": "Build settlements, roads and cities by trading and spending resources. Dice rolls produce resources for matching adjacent settlements. Reach 10 victory points on your turn to win.",
+  "setup": [
+    "Build the island and place number tokens as shown in the base-game setup; put the robber on the desert.",
+    "Each player places 2 settlements and 2 roads in snake order; take the starting resources shown by your second settlement.",
+    "Shuffle development cards and place the resource cards in separate supplies."
+  ],
+  "firstTurn": "Suppose you roll an 8 and your settlement borders a forest marked 8. Take one lumber. If you have a brick too, spend both to extend your road by one edge.",
+  "tricky": [
+    "A 7 produces nothing. Everyone holding more than seven resource cards discards half, rounded down. Move the robber and steal a random resource from one player with a building beside its new hex.",
+    "Leave at least two edges between settlements. Longest Road and Largest Army are worth two points each and can change hands."
+  ],
+  "win": "Reach 10 points on your own turn. Settlements score one and cities two. Count victory point cards and any awards you currently hold.",
+  "references": [
+    {
+      "title": "CATAN base game rulebook",
+      "url": "https://www.catan.com/sites/default/files/2021-06/catan_base_rules_2020_200707.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Candy Land",
+  "aliases": [
+    "Candyland"
+  ],
+  "category": "family",
+  "players": "2–4",
+  "minutes": "15",
+  "age": 3,
+  "edition": "Classic edition (Hasbro)",
+  "summary": "Race along the colourful path to the Candy Castle by drawing colour cards. Move to the next matching colour or picture space. Reach the castle first to win.",
+  "setup": [
+    "Place the board out and shuffle the cards.",
+    "Each player chooses a pawn and puts it at Start."
+  ],
+  "firstTurn": "For example, draw a blue card and move your pawn to the next blue space.",
+  "tricky": [
+    "Picture cards move you to the named picture space, even if that sends you backwards.",
+    "You do not need to count spaces; match the card."
+  ],
+  "win": "First pawn to reach the Candy Castle wins.",
+  "references": [
+    {
+      "title": "Candy Land rules",
+      "url": "https://www.hasbro.com/common/instruct/candyland.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

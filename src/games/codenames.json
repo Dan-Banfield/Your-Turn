@@ -1,0 +1,30 @@
+{
+  "name": "Codenames",
+  "aliases": [],
+  "category": "party",
+  "players": "4–8+",
+  "minutes": "15",
+  "age": 14,
+  "edition": "Classic base game",
+  "summary": "Two spymasters give one-word clues and a number to help their team find its agents among 25 words. Teammates guess words while avoiding the other team, bystanders and the assassin. Find all your agents first to win.",
+  "setup": [
+    "Split into two teams and pick one spymaster each. Lay 25 words in a five-by-five grid.",
+    "Seat the spymasters together facing the others. Only they can see the key card. The coloured edges show who starts.",
+    "Give the starting team nine agents and the other team eight. Keep the seven bystanders and the assassin handy."
+  ],
+  "firstTurn": "Say “river, two” to connect BANK and STREAM. If your team finds both, they may stop or risk one more guess.",
+  "tricky": [
+    "Don’t use a visible word or a form of it as your clue. The clue must connect meanings, not spelling or position.",
+    "Guess at least once. After correct guesses, you may stop or continue up to the clue number plus one. A wrong guess ends your turn and an opposing agent counts for the other team.",
+    "The two- and three-player variants change the team setup."
+  ],
+  "win": "First team to uncover all its agents wins; assassin selection loses at once.",
+  "references": [
+    {
+      "title": "Codenames rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/codenames/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

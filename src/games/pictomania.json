@@ -1,0 +1,32 @@
+{
+  "name": "Pictomania",
+  "aliases": [],
+  "category": "party",
+  "players": "3–6",
+  "minutes": "30–45",
+  "age": 8,
+  "edition": "CGE 2018 edition",
+  "summary": "Everyone draws a secret word at the same time while trying to guess the words other players are sketching. Correct guesses earn points, while drawings that nobody guesses cost points. After four rounds, the player with the highest total score wins.",
+  "setup": [
+    "Each player takes a color's pencil, guessing cards, scoring tokens, and a folded four-page drawing sheet.",
+    "For round one, display three green word cards; shuffle the letter and number cards separately and secretly assign each player a word."
+  ],
+  "firstTurn": "Start drawing your assigned word while watching the other sketches; when you recognize a word, place the matching guess card by that player's drawing.",
+  "tricky": [
+    "Everyone draws and guesses simultaneously, so do not give verbal clues or show your assigned word.",
+    "Score correct guesses positively and leftover tokens for unguessed drawings negatively; repeat with the next difficulty color for four rounds."
+  ],
+  "win": "After four rounds, the player with the highest total score wins.",
+  "references": [
+    {
+      "title": "Pictomania official rules (English PDF, Czech Games Edition)",
+      "url": "https://filemanager.czechgames.com/storage/files/pictomania/rules/pictomania-rules-en.pdf"
+    },
+    {
+      "title": "Pictomania official game page and downloads (Czech Games Edition)",
+      "url": "https://czechgames.com/en/pictomania/"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Carcassonne",
+  "aliases": [
+    "Carcassonne Base Game"
+  ],
+  "category": "strategy",
+  "players": "2–5",
+  "minutes": "30–45",
+  "age": 7,
+  "edition": "Base game",
+  "summary": "Take one landscape tile each turn and extend the shared map of roads, cities, fields and monasteries. You may place a follower on the tile you just added to claim a feature. Score completed features and fields, then highest score wins.",
+  "setup": [
+    "Place the start tile face up and shuffle the other landscape tiles face down into a draw stack.",
+    "Give each player 7 followers of one colour; put the eighth follower on space 0 of the score track.",
+    "Keep the scoring summary nearby."
+  ],
+  "firstTurn": "Draw a tile and fit it to the map so every touching road, city, or field edge matches. You may place one follower on a feature of that tile only if that connected feature has no follower already.",
+  "tricky": [
+    "A follower cannot be placed on a feature already occupied, even if the existing follower is on a connected tile.",
+    "Followers on fields stay until final scoring."
+  ],
+  "win": "After the last tile, unfinished roads and cities score one per tile, plus one per city shield. Monasteries score one for their own tile and each neighbour. Farmers score three per completed city touching their field. Score each feature for the player with the most meeples there, including all tied players. Highest total wins.",
+  "references": [
+    {
+      "title": "Carcassonne rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/carcassonne/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

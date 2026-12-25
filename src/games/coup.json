@@ -1,0 +1,28 @@
+{
+  "name": "Coup",
+  "aliases": [],
+  "category": "card",
+  "players": "3–6",
+  "minutes": "15",
+  "age": 13,
+  "edition": "Base game, standard multiplayer rules",
+  "summary": "Bluff or tell the truth to take actions and build your coin stash while trying to expose rival claims. Each player has two hidden influence cards, and losing both eliminates you. Be the last player with influence remaining.",
+  "setup": [
+    "Shuffle the character deck, deal two cards face down to each player, and give each player two coins.",
+    "Put the remaining cards face down as the Court deck and choose a starting player."
+  ],
+  "firstTurn": "Take two coins as foreign aid, unless another player claims Duke and blocks it. You may challenge that claim.",
+  "tricky": [
+    "You may claim any character action whether or not you hold that character, but a challenged false claim costs influence.",
+    "A player with ten or more coins must Coup on their turn."
+  ],
+  "win": "The last player with at least one influence card wins.",
+  "references": [
+    {
+      "title": "Coup rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/coup/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Exploding Kittens",
+  "aliases": [],
+  "category": "card",
+  "players": "2–5",
+  "minutes": "15",
+  "age": 7,
+  "edition": "Original edition",
+  "summary": "Play action cards to manage the draw pile and avoid an Exploding Kitten. If you draw one, use a Defuse card or you are out. Be the last player remaining.",
+  "setup": [
+    "Remove all the Exploding Kittens and Defuses. Give everyone one Defuse.",
+    "Shuffle two spare Defuses back in (just one for five players). Deal seven more cards each.",
+    "Shuffle one fewer kitten than the number of players into the remaining deck. Put it face down in the middle."
+  ],
+  "firstTurn": "Play a See the Future card to peek at the top three cards; if you choose not to change your plan, draw to end your turn.",
+  "tricky": [
+    "A Defuse lets you put the kitten back secretly at any position in the deck.",
+    "Attack ends your turn and gives the next player two turns; Skip avoids drawing."
+  ],
+  "win": "Last player not eliminated wins.",
+  "references": [
+    {
+      "title": "Exploding Kittens rules (Exploding Kittens)",
+      "url": "https://cdn.shopify.com/s/files/1/0345/9180/1483/files/ekoe-instructions-english.pdf?v=1743802429"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Qwirkle",
+  "aliases": [],
+  "category": "family",
+  "players": "2–4",
+  "minutes": "30–45",
+  "age": 6,
+  "edition": "Classic edition (MindWare)",
+  "summary": "Place tiles in lines that share one colour or one shape, without repeating an identical tile in a line. Score for each line you extend. Score a Qwirkle for completing six, and finish with the highest score.",
+  "setup": [
+    "Put all tiles in the bag and mix them; each player draws six.",
+    "Players reveal their largest legal matching set; that player starts."
+  ],
+  "firstTurn": "For example, place a blue circle beside a line of blue shapes, as long as no blue circle is already in that line.",
+  "tricky": [
+    "A line can have up to six tiles and must be all one shape in different colours or one colour in different shapes.",
+    "You cannot place an exact duplicate in a line.",
+    "A completed line of six scores six plus six bonus points."
+  ],
+  "win": "When the bag is empty and someone plays their final tile, finish; that player gets six bonus points. Highest score wins.",
+  "references": [
+    {
+      "title": "Qwirkle rules",
+      "url": "https://i.mindware.com/match/original/Asset_Type/Document/origFilename/32016/"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

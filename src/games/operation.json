@@ -1,0 +1,28 @@
+{
+  "name": "Operation",
+  "aliases": [],
+  "category": "family",
+  "players": "1+",
+  "minutes": "20",
+  "age": 6,
+  "edition": "Classic edition (Hasbro)",
+  "summary": "Use tweezers to remove ailment pieces from the patient without touching the metal edges. A buzz means your attempt failed and another player can try. Earn the most money from successful removals to win.",
+  "setup": [
+    "Insert batteries if required and lay the patient board flat.",
+    "Separate ailment pieces and cards; choose a banker and give players equal starting money if included."
+  ],
+  "firstTurn": "Take the top ailment card, turn it over and try to remove the named piece with the tweezers without touching the metal edges.",
+  "tricky": [
+    "Touching the cavity edge triggers the buzzer and ends your attempt.",
+    "Some editions award a specialist bonus for a matching body part; check the card and edition rules."
+  ],
+  "win": "When all pieces are removed, the player with the most money wins.",
+  "references": [
+    {
+      "title": "Operation rules",
+      "url": "https://assets-us-01.kc-usercontent.com:443/500e0a65-283d-00ef-33b2-7f1f20488fe2/16309883-252d-4467-94fe-a7db4a4bfa2c/B21764823_INST_CLASSIC_OPERATION_S22.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

@@ -1,0 +1,32 @@
+{
+  "name": "The Game of Life",
+  "aliases": [
+    "Game of Life"
+  ],
+  "category": "family",
+  "players": "2–4",
+  "minutes": "45",
+  "age": 8,
+  "edition": "Classic edition (Hasbro)",
+  "summary": "Travel through life choosing paths such as college and career while collecting pay and life events. Spin, move and resolve the space you land on. Retire with the greatest fortune to win.",
+  "setup": [
+    "Assemble the board and attach buildings, mountains and spinner.",
+    "Separate cards by type and place them face down; each player takes a car and peg.",
+    "Choose a banker; take the starting money specified by the edition."
+  ],
+  "firstTurn": "For example, if you choose College, take the College route and follow its first space after spinning.",
+  "tricky": [
+    "Career and salary cards have different pay and space rules; follow the card you draw.",
+    "Life tiles are kept face down until scoring.",
+    "Retirement bonus depends on arrival order and the edition’s printed rules."
+  ],
+  "win": "At retirement, cash in life tiles and money; the richest player wins.",
+  "references": [
+    {
+      "title": "The Game of Life rules",
+      "url": "https://assets-us-01.kc-usercontent.com:443/500e0a65-283d-00ef-33b2-7f1f20488fe2/80e33fce-d2d9-4d29-aab7-77de0b253bd6/1aed0a87097e40506c18d3ed2297c09a.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

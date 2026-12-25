@@ -1,0 +1,30 @@
+{
+  "name": "Go Fish",
+  "aliases": [
+    "Fish"
+  ],
+  "category": "card",
+  "players": "2–5",
+  "minutes": "15–30",
+  "age": 4,
+  "edition": "Standard 52-card deck",
+  "summary": "Ask another player for a rank you already hold, trying to collect four of a kind. If they have that rank, they hand over all matching cards; otherwise draw from the stock. The player with most completed books wins.",
+  "setup": [
+    "Deal seven cards each with two or three players, five each with four or five.",
+    "Leave the remaining deck face down in the middle. Group your cards by rank."
+  ],
+  "firstTurn": "Holding a 9, ask Sam for nines. Take every 9 Sam has and ask again. If Sam has none, draw one. Draw a 9 and you get another turn.",
+  "tricky": [
+    "You may only ask for a rank already in your hand.",
+    "If the stock is empty after a failed ask, the turn passes."
+  ],
+  "win": "Lay down four matching cards as a book. If you have no cards on your turn, draw one if possible. Once all 13 books are down, the most books wins.",
+  "references": [
+    {
+      "title": "Bicycle Cards Go Fish",
+      "url": "https://bicyclecards.com/how-to-play/go-fish/"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

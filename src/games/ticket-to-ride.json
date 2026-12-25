@@ -1,0 +1,33 @@
+{
+  "name": "Ticket to Ride",
+  "aliases": [
+    "Ticket to Ride USA",
+    "Train game"
+  ],
+  "category": "strategy",
+  "players": "2–5",
+  "minutes": "30–60",
+  "age": 8,
+  "edition": "USA base game",
+  "summary": "Collect coloured train cards and use them to claim routes between cities. Complete destination tickets for points, while long routes also score more. The player with the highest score after the final round wins.",
+  "setup": [
+    "Give each player 45 trains and the matching scoring marker; place markers on 0.",
+    "Deal 4 train cards to each player and reveal 5 train cards face up.",
+    "Deal 3 destination tickets to each player; each must keep at least 2 and return unwanted tickets to the bottom of the deck."
+  ],
+  "firstTurn": "Choose one action: draw train cards, claim a route, or draw destination tickets. For example, discard 3 red train cards to claim a 3-train red route between two connected cities.",
+  "tricky": [
+    "Draw two train cards from the display or deck. A face-up locomotive uses the whole draw action and cannot be taken second.",
+    "A route of one to six spaces scores 1, 2, 4, 7, 10 or 15 points respectively.",
+    "With two or three players, taking one side of a double route closes the other."
+  ],
+  "win": "When someone ends a turn with two trains or fewer, everyone gets one final turn, including that player. Add completed tickets and subtract failed ones. Award 10 extra points for the longest continuous route, including ties. Highest score wins.",
+  "references": [
+    {
+      "title": "Ticket to Ride rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/ticket-to-ride/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Battleship",
+  "aliases": [
+    "Battleships"
+  ],
+  "category": "family",
+  "players": "2",
+  "minutes": "30",
+  "age": 7,
+  "edition": "Classic edition (Hasbro)",
+  "summary": "Secretly place your fleet on your ocean grid, then call coordinates to find the other fleet. Mark hits and misses as you track your guesses. Sink every opposing ship first to win.",
+  "setup": [
+    "Sit opposite each other with raised grids separating your boards.",
+    "Each player places their five ships on the ocean grid, horizontally or vertically.",
+    "Set red hit pegs and white miss pegs nearby."
+  ],
+  "firstTurn": "For example, call C-5; your opponent says hit or miss, and you place the matching peg in your tracking grid.",
+  "tricky": [
+    "Ships cannot overlap or extend beyond the grid.",
+    "A hit does not reveal which ship was struck unless your edition includes that rule.",
+    "Salvo and mission modes are optional variants, not the basic game."
+  ],
+  "win": "Sink all five opposing ships first.",
+  "references": [
+    {
+      "title": "Battleship rules",
+      "url": "https://www.hasbro.com/common/instruct/battleship.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

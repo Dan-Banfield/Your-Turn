@@ -1,0 +1,28 @@
+{
+  "name": "Wavelength",
+  "aliases": [],
+  "category": "party",
+  "players": "2–12",
+  "minutes": "30–45",
+  "age": 14,
+  "edition": "2020 edition",
+  "summary": "Teams use a clue to point their dial towards a hidden target on a spectrum. The clue giver knows the target, but their team only sees the clue and guesses its position. Earn points for getting close and score more points for an exact hit.",
+  "setup": [
+    "Divide into two teams, choose a clue giver and set the target screen/dial.",
+    "Place the scoring marker at zero and choose a spectrum card."
+  ],
+  "firstTurn": "If the spectrum is “cold to hot”, clue “tea” for a target nearer the hot end; your team places the dial accordingly.",
+  "tricky": [
+    "Clues should indicate a position on the spectrum, not directly name a number.",
+    "The other team may predict whether the dial is left or right before the active team locks in."
+  ],
+  "win": "First team to reach 10 points wins; if tied, play sudden-death turns until one team scores more.",
+  "references": [
+    {
+      "title": "Wavelength rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/wavelength/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

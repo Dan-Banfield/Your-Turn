@@ -1,0 +1,31 @@
+{
+  "name": "Wingspan",
+  "aliases": [
+    "Wingspan board game"
+  ],
+  "category": "strategy",
+  "players": "1–5",
+  "minutes": "40–70",
+  "age": 10,
+  "edition": "Base game",
+  "summary": "Attract birds to habitats on your wildlife preserve by playing bird cards and collecting food and eggs. Each of four rounds gives fewer turns, so plan engine actions carefully. Highest score from birds, objectives and bonuses wins.",
+  "setup": [
+    "Give each player a player mat and 8 action cubes; set out the bird tray, feeder, and round goal tiles.",
+    "Deal 5 bird cards and 5 food tokens; keep any number of bird cards and discard 1 food for each card kept beyond the first.",
+    "Give each player 2 bonus cards and have them keep 1; set the round marker to round 1."
+  ],
+  "firstTurn": "Choose one action row and place a cube on its leftmost open space. For example, choose Gain Food, take the food shown there, then activate brown bird powers in that row from right to left.",
+  "tricky": [
+    "Birds need the habitat and food shown; eggs and tucked cards count toward capacity.",
+    "Round goal scoring is competitive and depends on its tile."
+  ],
+  "win": "After four rounds, total bird, bonus, end-of-round, egg, cached-food and tucked-card points; highest wins.",
+  "references": [
+    {
+      "title": "Wingspan rules and FAQ",
+      "url": "https://stonemaiergames.com/games/wingspan/rules/"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

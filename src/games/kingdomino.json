@@ -1,0 +1,32 @@
+{
+  "name": "Kingdomino",
+  "aliases": [
+    "Kingdomino Origins"
+  ],
+  "category": "strategy",
+  "players": "2–4",
+  "minutes": "15–25",
+  "age": 8,
+  "edition": "Original game",
+  "summary": "Choose dominoes and fit them into a kingdom no larger than 5 by 5, matching at least one adjacent terrain edge. Connected terrain areas score their number of squares multiplied by their crowns. Highest score wins.",
+  "setup": [
+    "Give each player a castle and starting tile; use 2 kings each in a 2-player game, otherwise 1. Remove 24 dominoes for 2 players or 12 for 3; use all 48 for 4.",
+    "Shuffle the remaining dominoes and reveal a row equal to the number of kings in play, ordered by number.",
+    "Randomly assign kings to the revealed dominoes; each chosen domino determines that player’s order next round."
+  ],
+  "firstTurn": "In king order, place the domino you chose last round in your kingdom, then move your king to an open domino in the new row. Match at least one terrain edge, horizontally or vertically, and keep the kingdom within 5 by 5.",
+  "tricky": [
+    "The starting tile is wild and matches any terrain; otherwise, a new domino must match at least one adjacent terrain edge.",
+    "Discard a domino if it cannot fit the 5 by 5 grid or connect legally; it scores nothing.",
+    "A connected terrain area with no crowns scores zero; in 2-player games, each player takes two placements per round."
+  ],
+  "win": "After the final placement, score every connected terrain area as its number of squares multiplied by its crowns. Highest total wins; ties go to the player with the largest property, then the most crowns.",
+  "references": [
+    {
+      "title": "Blue Orange official Kingdomino rules PDF",
+      "url": "https://blueorangegames.eu/wp-content/uploads/2017/04/KINGDOMINO_rules_ML.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

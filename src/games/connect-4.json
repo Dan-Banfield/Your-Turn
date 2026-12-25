@@ -1,0 +1,30 @@
+{
+  "name": "Connect 4",
+  "aliases": [
+    "Four in a Row"
+  ],
+  "category": "family",
+  "players": "2",
+  "minutes": "10",
+  "age": 6,
+  "edition": "Classic edition (Hasbro)",
+  "summary": "Drop coloured discs into the grid, where each falls to the lowest open space in its column. Take turns trying to make an unbroken line of four. Make the first line horizontally, vertically or diagonally to win.",
+  "setup": [
+    "Fit the grid into its stand and give each player 21 discs of one colour.",
+    "Choose who goes first."
+  ],
+  "firstTurn": "For example, drop a red disc into the centre column; it lands on the bottom row.",
+  "tricky": [
+    "A disc cannot be moved once it has landed.",
+    "If the grid fills without a line of four, the game is a draw."
+  ],
+  "win": "First to connect four discs in a straight horizontal, vertical or diagonal line wins.",
+  "references": [
+    {
+      "title": "Connect 4 rules",
+      "url": "https://www.hasbro.com/common/instruct/connectfour.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

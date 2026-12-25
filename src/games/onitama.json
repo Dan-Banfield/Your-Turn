@@ -1,0 +1,29 @@
+{
+  "name": "Onitama",
+  "aliases": [],
+  "category": "two-player",
+  "players": "2",
+  "minutes": "15",
+  "age": 8,
+  "edition": "Arcane Wonders edition",
+  "summary": "Move one of your pieces using the movement pattern on a shared card. Used cards move to your opponent, so every move changes both players’ future choices. Capture their master or move your master to their temple arch to win.",
+  "setup": [
+    "Place the five pieces for each player on the marked starting squares.",
+    "Reveal five movement cards; each player takes two and put one beside the board as the spare."
+  ],
+  "firstTurn": "For example, use the Tiger card to move your master two spaces forward, then exchange Tiger with the spare card.",
+  "tricky": [
+    "Movement diagrams are relative to the moving player’s perspective.",
+    "You may capture an opposing piece by landing on it.",
+    "You cannot move onto your own piece or off the 5×5 board."
+  ],
+  "win": "Capture the opponent’s master or move your master onto their temple arch.",
+  "references": [
+    {
+      "title": "Onitama rules",
+      "url": "https://www.arcanewonders.com/wp-content/uploads/2021/05/Onitama-Rulebook.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

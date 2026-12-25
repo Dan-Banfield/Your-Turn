@@ -1,0 +1,31 @@
+{
+  "name": "Scythe",
+  "aliases": [
+    "Scythe board game"
+  ],
+  "category": "strategy",
+  "players": "1–5",
+  "minutes": "90–115",
+  "age": 14,
+  "edition": "2016 edition",
+  "summary": "Lead a faction in an alternate 1920s Europe, gathering resources, building, recruiting and exploring. Each turn choose a top-row action and may also pay for its paired bottom-row action. The game ends when a player places their sixth star; highest coin score wins.",
+  "setup": [
+    "Give each player one faction mat and one player mat, matching pieces, popularity, power, and objective cards as directed.",
+    "Build the map, place encounter tokens and resources, and set each faction's character and starting mech on its home base.",
+    "Set the popularity, power, and event markers to the indicated starting values."
+  ],
+  "firstTurn": "Move your action marker to a different section of your player mat. For example, choose Produce to take the printed resources from eligible territories, then you may pay for that section's bottom action.",
+  "tricky": [
+    "You cannot choose the same section as last turn.",
+    "Combat is resolved with power plus secretly chosen combat cards; stars are not victory points by themselves."
+  ],
+  "win": "The game stops immediately when a player places their sixth star. Keep your coins and add the bonuses for stars, territories and pairs of resources at your popularity level. Count structure bonuses too. Most coins wins.",
+  "references": [
+    {
+      "title": "Scythe rules",
+      "url": "https://stonemaiergames.com/games/scythe/rules/"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

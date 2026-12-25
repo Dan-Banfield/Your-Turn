@@ -1,0 +1,28 @@
+{
+  "name": "One Night Ultimate Werewolf",
+  "aliases": [],
+  "category": "party",
+  "players": "3–10",
+  "minutes": "10",
+  "age": 8,
+  "edition": "2014 base game",
+  "summary": "Players receive hidden roles, use a brief night phase and then discuss who may be a werewolf. The group votes to eliminate one player. The villagers win if a werewolf is eliminated; the werewolves win if none is.",
+  "setup": [
+    "Choose roles for everyone plus three centre cards and deal one face down to each player.",
+    "Use the app or moderator to run the night actions, then allow discussion."
+  ],
+  "firstTurn": "After the night phase, each player explains their suspicion, then everyone votes simultaneously for one player.",
+  "tricky": [
+    "A player’s role may change during night; the role they hold at the end determines team.",
+    "With no werewolf in play, villagers need to eliminate a villager for the werewolf team to win."
+  ],
+  "win": "Villagers win if a werewolf is eliminated; werewolves win if no werewolf is eliminated.",
+  "references": [
+    {
+      "title": "One Night Ultimate Werewolf rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/one-night-ultimate-werewolf/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Articulate!",
+  "aliases": [],
+  "category": "party",
+  "players": "4–20",
+  "minutes": "30–60",
+  "age": 12,
+  "edition": "Original board game",
+  "summary": "Describe as many words as you can to your team before the timer runs out, without saying the words themselves. Move one space for each correct guess. Reach the finish, then win a final clue against the other teams.",
+  "setup": [
+    "Split into teams of at least two. Give each team a piece on Start and put the spinner in the middle of the board.",
+    "Decide who describes first on each team. Put the cards and timer within reach."
+  ],
+  "firstTurn": "If the category is Object and the word is “kettle”, try “you boil water in it”. Once your teammates get it, take a fresh card and keep going until time runs out.",
+  "tricky": [
+    "Don’t say any part of the answer, give initials or use rhymes. You can pass once per turn.",
+    "On a white control segment, describe the control entry to everyone. The team that guesses first takes the next turn."
+  ],
+  "win": "When you reach or pass Finish, describe a control entry to all the teams. Your own team must get it first to win.",
+  "references": [
+    {
+      "title": "Articulate! rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/articulate/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

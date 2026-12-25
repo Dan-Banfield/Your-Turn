@@ -1,0 +1,31 @@
+{
+  "name": "Sorry!",
+  "aliases": [
+    "Sorry"
+  ],
+  "category": "family",
+  "players": "2–4",
+  "minutes": "30",
+  "age": 6,
+  "edition": "Classic edition (Hasbro)",
+  "summary": "Race all four pawns from Start to Home by drawing cards and moving around the track. Use special cards to send opponents back to Start. Get all your pawns Home first to win.",
+  "setup": [
+    "Each player chooses a colour and puts four pawns in its Start.",
+    "Shuffle the cards and place the deck face down; leave space for a discard pile."
+  ],
+  "firstTurn": "For example, draw a 1 or 2 card to move one pawn from Start onto its entry square, then move as instructed.",
+  "tricky": [
+    "A pawn must enter Home by exact count.",
+    "You may not land on your own pawn; it blocks the space.",
+    "A slide sends any pawns on its coloured section back to Start, including your own."
+  ],
+  "win": "First to move all four pawns into Home wins.",
+  "references": [
+    {
+      "title": "Sorry! rules",
+      "url": "https://assets-us-01.kc-usercontent.com:443/500e0a65-283d-00ef-33b2-7f1f20488fe2/d0dc3b91-28ec-4f9a-b32b-31306ae2cb17/af23343336930172b83a82fd2897c930.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

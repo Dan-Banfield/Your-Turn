@@ -1,0 +1,31 @@
+{
+  "name": "Trouble",
+  "aliases": [
+    "Frustration"
+  ],
+  "category": "family",
+  "players": "2–4",
+  "minutes": "30",
+  "age": 5,
+  "edition": "Classic Pop-O-Matic edition (Hasbro)",
+  "summary": "Race your four pegs around the track and into your home spaces. Pop the die and move a peg according to the result. First to get all four pegs home wins.",
+  "setup": [
+    "Each player takes a colour and puts four pegs in the matching base.",
+    "Set the board in the centre with the Pop-O-Matic die ready."
+  ],
+  "firstTurn": "For example, pop a 6, move a peg from base to Start, then pop again for that turn’s movement.",
+  "tricky": [
+    "You need a six to leave base.",
+    "Landing on an opponent sends their peg back to base.",
+    "Move into home lanes only in your own colour and use exact counts."
+  ],
+  "win": "First to get all four pegs into the home spaces wins.",
+  "references": [
+    {
+      "title": "Trouble rules",
+      "url": "https://www.hasbro.com/common/instruct/trouble.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

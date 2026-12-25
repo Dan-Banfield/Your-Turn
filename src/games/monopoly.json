@@ -1,0 +1,32 @@
+{
+  "name": "Monopoly",
+  "aliases": [
+    "Monopoly Classic"
+  ],
+  "category": "family",
+  "players": "2–8",
+  "minutes": "60–180",
+  "age": 8,
+  "edition": "Classic edition (Parker Brothers rules)",
+  "summary": "Buy properties, collect rent and build houses or hotels as you move around the board. Use auctions and trades to grow your holdings. Win by driving every other player into bankruptcy.",
+  "setup": [
+    "Put the board out; shuffle Chance and Community Chest separately.",
+    "Each player takes a token and receives $1,500 from the banker: two $500s, two $100s, two $50s, six $20s, five $10s, five $5s and five $1s.",
+    "Place tokens on GO and put deeds, houses and hotels by the board."
+  ],
+  "firstTurn": "For example, roll a 5 from GO and move to Reading Railroad; if it is unowned, choose to buy it or put it up for auction.",
+  "tricky": [
+    "A roll of doubles gives another turn, but three doubles in a row sends you to Jail.",
+    "Passing GO pays the printed salary; landing on GO does not add a separate bonus.",
+    "You may not collect rent while your property is mortgaged."
+  ],
+  "win": "The last player solvent wins; the rules also describe a timed game ending after a chosen time.",
+  "references": [
+    {
+      "title": "Monopoly rules",
+      "url": "https://www.hasbro.com/common/instruct/monins.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

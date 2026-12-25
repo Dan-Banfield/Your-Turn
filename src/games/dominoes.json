@@ -1,0 +1,30 @@
+{
+  "name": "Dominoes",
+  "aliases": [
+    "Draw dominoes"
+  ],
+  "category": "family",
+  "players": "2–4",
+  "minutes": "30",
+  "age": 6,
+  "edition": "Draw dominoes, Pagat version",
+  "summary": "Match a tile to either end of the line to get rid of your dominoes. Draw if you can’t play, leaving the last two tiles untouched. Empty your hand or have the fewest pips when play stalls to score towards the target.",
+  "setup": [
+    "Mix a double-six set face down. Draw seven tiles each for two or three players, or six each for four.",
+    "Keep your tiles hidden. The spare tiles form the boneyard. Draw lots to decide who starts."
+  ],
+  "firstTurn": "For example, if the exposed end is 5, play a tile with a 5 on that end; otherwise draw until able to play.",
+  "tricky": [
+    "Play doubles crosswise. The line still has only two open ends.",
+    "You may draw even if you could play. Leave two tiles in the boneyard and pass only if you cannot play or draw."
+  ],
+  "win": "When someone empties their hand or nobody can play, count unplayed pips. Lowest wins the others’ combined total minus their own. Ties score nothing. Play to 100 for two players, or 61 for three or four playing individually.",
+  "references": [
+    {
+      "title": "Draw dominoes rules (Pagat)",
+      "url": "https://www.pagat.com/domino/line/draw.html"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

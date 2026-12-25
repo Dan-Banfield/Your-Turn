@@ -1,0 +1,28 @@
+{
+  "name": "Taco Cat Goat Cheese Pizza",
+  "aliases": [],
+  "category": "card",
+  "players": "2–8",
+  "minutes": "10",
+  "age": 8,
+  "edition": "2018 edition",
+  "summary": "Players take turns saying Taco, Cat, Goat, Cheese, Pizza while revealing cards. When spoken word matches the card, everyone slaps the pile; last hand takes it. Get rid of all your cards and be first to slap a match to win.",
+  "setup": [
+    "Shuffle and deal all cards face down as evenly as possible.",
+    "Players keep their stacks face down and do not look at them."
+  ],
+  "firstTurn": "Say “Taco” and flip your top card into the pile; if it shows Taco, everyone slaps the pile.",
+  "tricky": [
+    "A false slap means you collect the pile. Keep up the rhythm even after your stack runs out.",
+    "Before slapping on a special card, beat your chest for Gorilla, tap the table with both hands for Groundhog, or clap overhead for Narwhal."
+  ],
+  "win": "After emptying your stack, be first to correctly slap a match or a special card.",
+  "references": [
+    {
+      "title": "Taco Cat Goat Cheese Pizza rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/taco-cat-goat-cheese-pizza/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

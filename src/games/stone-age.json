@@ -1,0 +1,31 @@
+{
+  "name": "Stone Age",
+  "aliases": [
+    "Stone Age board game"
+  ],
+  "category": "strategy",
+  "players": "2–4",
+  "minutes": "60–90",
+  "age": 10,
+  "edition": "Hans im Glück base game",
+  "summary": "Place workers to gather resources, hunt, build huts and develop tools in a prehistoric village. More workers give you more dice, while food must be collected to feed your tribe. After the end trigger, most points from buildings, civilisation cards and resources wins.",
+  "setup": [
+    "Set out the board, resources, food, buildings, civilisation cards, and round marker.",
+    "Give each player a player board, 5 workers, 12 food, and a tool marker at 0; put the remaining workers and tools nearby.",
+    "Reveal 4 civilisation cards and fill the building spaces according to the rules."
+  ],
+  "firstTurn": "Place one or more of your workers on a location. For example, put 2 workers in the hunting area; when all players finish placement, roll 2 dice and divide the result by 2 to take food.",
+  "tricky": [
+    "Resource gathering uses dice and divides by the resource value, with tools available to modify rolls.",
+    "At the end of each round, feed every worker or lose points."
+  ],
+  "win": "When a building stack empties, finish that round. If you cannot refill the civilisation display at the start of a round, stop immediately. Add civilisation bonuses and one point per leftover resource to the track score. Most points wins.",
+  "references": [
+    {
+      "title": "Stone Age rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/stone-age/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

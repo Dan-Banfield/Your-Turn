@@ -1,0 +1,28 @@
+{
+  "name": "Pictionary",
+  "aliases": [],
+  "category": "party",
+  "players": "4–16",
+  "minutes": "30",
+  "age": 8,
+  "edition": "2021 edition",
+  "summary": "Draw a clue so your team can guess the word before time runs out. Teams move along the track as they guess; some spaces make all teams draw at once. The first team to reach the final challenge and guess correctly wins.",
+  "setup": [
+    "Split into teams, place counters at Start and set out paper and timer.",
+    "Shuffle clue cards and choose the first drawer."
+  ],
+  "firstTurn": "Draw the clue word without letters or speech while your team guesses before the timer ends.",
+  "tricky": [
+    "All Play prompts involve every team; follow the board space instructions.",
+    "A drawing may not use numbers or verbal clues."
+  ],
+  "win": "First team to win the final All Play challenge reaches Finish and wins.",
+  "references": [
+    {
+      "title": "Pictionary rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/pictionary/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

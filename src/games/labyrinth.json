@@ -1,0 +1,31 @@
+{
+  "name": "Labyrinth",
+  "aliases": [
+    "The aMAZEing Labyrinth"
+  ],
+  "category": "family",
+  "players": "2–4",
+  "minutes": "30",
+  "age": 7,
+  "edition": "Classic edition (Ravensburger)",
+  "summary": "Slide a spare maze tile into the board to shift paths, then move your pawn through the newly connected corridors. Reach the treasure shown on your next card. Collect all your treasures and return to your start to win.",
+  "setup": [
+    "Arrange fixed tiles and shuffled movable tiles as shown in the board layout.",
+    "Deal treasure cards equally and keep them face down; place pawns at matching corners."
+  ],
+  "firstTurn": "For example, push the spare tile into the arrow marked on the board, then walk your pawn along the opened corridor.",
+  "tricky": [
+    "You must push a tile every turn, even if the move is unhelpful.",
+    "You may not immediately reverse the previous player’s push.",
+    "A pawn pushed off the board returns on the opposite side."
+  ],
+  "win": "Collect all your pictured treasures and return to your starting corner first.",
+  "references": [
+    {
+      "title": "Labyrinth rules",
+      "url": "https://product-files.ravensburger.cloud/manuals/664586.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

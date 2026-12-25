@@ -1,0 +1,30 @@
+{
+  "name": "Chutes and Ladders",
+  "aliases": [
+    "Snakes and Ladders"
+  ],
+  "category": "family",
+  "players": "2–4",
+  "minutes": "20",
+  "age": 4,
+  "edition": "Classic edition (Hasbro)",
+  "summary": "Spin and move your counter up the numbered board. Climb a ladder when you land at its bottom, but slide down a chute when you land at its top. Reach the final square first to win.",
+  "setup": [
+    "Place the board centrally and give each player a counter.",
+    "Set the spinner beside the board and put all counters at Start."
+  ],
+  "firstTurn": "For example, spin 4 and move four squares; climb a ladder only if your counter lands at its foot.",
+  "tricky": [
+    "A ladder or chute applies only when you land on its endpoint.",
+    "The classic rules say to reach square 100; they do not require an exact count."
+  ],
+  "win": "First to reach square 100 wins.",
+  "references": [
+    {
+      "title": "Chutes and Ladders rules",
+      "url": "https://www.hasbro.com/common/instruct/chutesandladders.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

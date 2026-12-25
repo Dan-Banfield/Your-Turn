@@ -1,0 +1,28 @@
+{
+  "name": "The Resistance: Avalon",
+  "aliases": [],
+  "category": "party",
+  "players": "5–10",
+  "minutes": "30",
+  "age": 13,
+  "edition": "2012 base game",
+  "summary": "Players secretly belong to good or evil, with Merlin and the Assassin among the roles. Leaders propose teams for quests, and everyone votes; quest members secretly choose success or fail. Good wins three successful quests unless the Assassin identifies Merlin.",
+  "setup": [
+    "Deal hidden character cards and distribute loyalty tokens.",
+    "Set the quest track for the player count, select a leader and explain the roles in use."
+  ],
+  "firstTurn": "The leader proposes a team for quest one; everyone votes approve or reject at the same time.",
+  "tricky": [
+    "A rejected team advances the rejection marker; five rejected proposals in a row means evil wins.",
+    "Evil players may choose fail; good players must choose success."
+  ],
+  "win": "Evil wins with three failed quests or five consecutive rejected teams. After three successful quests, good wins unless the Assassin can identify Merlin.",
+  "references": [
+    {
+      "title": "The Resistance: Avalon rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/avalon/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

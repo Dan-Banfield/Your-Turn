@@ -1,0 +1,28 @@
+{
+  "name": "Monikers",
+  "aliases": [],
+  "category": "party",
+  "players": "4–16",
+  "minutes": "30–60",
+  "age": 17,
+  "edition": "2020 edition",
+  "summary": "Teams try to identify the same set of names over three rounds. Round one allows any clues, round two allows one word, and round three uses charades. Correct guesses score points, and the team with the most points after round three wins.",
+  "setup": [
+    "Choose a set of cards, split into teams and make a shared deck.",
+    "Each player secretly chooses cards to add, then shuffle the selected cards."
+  ],
+  "firstTurn": "In round one, describe the name on a card without saying the name itself; your team guesses before time runs out.",
+  "tricky": [
+    "The same cards return in later rounds, so remember what was revealed.",
+    "Pass cards you cannot clue; do not look ahead in the deck."
+  ],
+  "win": "Team with most points after three rounds wins.",
+  "references": [
+    {
+      "title": "Monikers rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/monikers/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": true
+}

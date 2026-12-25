@@ -1,0 +1,30 @@
+{
+  "name": "Lords of Waterdeep",
+  "aliases": [
+    "Dungeons & Dragons: Lords of Waterdeep"
+  ],
+  "category": "strategy",
+  "players": "2–5",
+  "minutes": "60–120",
+  "age": 12,
+  "edition": "Base game",
+  "summary": "Send agents to recruit adventurers, complete quests and construct buildings in Waterdeep. Secret Lord cards reward particular quest types or resources. After eight rounds, most victory points wins.",
+  "setup": [
+    "Place the board, agents, buildings, quest and intrigue decks, and cubes on their marked spaces.",
+    "Give each player their colour's agents, a Lord card, a starting quest, and the starting resources shown by the rules.",
+    "Set the round marker to 1, reveal 4 quests, and place the first-player marker."
+  ],
+  "firstTurn": "Place one agent on an open location and take its reward. For example, place an agent at a spot that gives 2 Fighters, then spend those Fighters if your active quest asks for them.",
+  "tricky": [
+    "Completed quests go to your completed pile and may grant immediate benefits; mandatory quests must be completed before other quests."
+  ],
+  "win": "After eight rounds, score points from completed quests, buildings and leftover resources plus Lord bonus; most points wins.",
+  "references": [
+    {
+      "title": "Lords of Waterdeep rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/lords-of-waterdeep/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

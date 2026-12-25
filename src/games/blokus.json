@@ -1,0 +1,29 @@
+{
+  "name": "Blokus",
+  "aliases": [],
+  "category": "family",
+  "players": "2–4",
+  "minutes": "30",
+  "age": 7,
+  "edition": "Classic edition (Mattel)",
+  "summary": "Lay your coloured shapes on the board, starting in a corner. New shapes must touch your own colour at a corner but never along an edge. Cover as many squares as you can to finish with the highest score.",
+  "setup": [
+    "Put the board in the middle and divide the tiles by colour. Each colour has 21 pieces and starts in a different corner.",
+    "With two players each controls two colours. With three, take turns playing the fourth colour, which doesn’t count towards individual scores."
+  ],
+  "firstTurn": "Put an L-shaped piece over your starting corner. On your next turn, aim to touch one of its exposed corners diagonally.",
+  "tricky": [
+    "Your pieces may touch opponents’ pieces on edges.",
+    "Once placed, pieces cannot move.",
+    "Standard scoring gives a 15-point bonus for placing all 21 pieces and another 5 if the last piece is the single square."
+  ],
+  "win": "When nobody can play, subtract one point per unused square. Clearing all your pieces scores 15 instead, plus five if you finished with the single square. Highest score wins.",
+  "references": [
+    {
+      "title": "Blokus rules",
+      "url": "https://service.mattel.com/instruction_sheets/R1983%20-%20Blokus.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

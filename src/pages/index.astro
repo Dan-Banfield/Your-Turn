@@ -1,0 +1,787 @@
+---
+import Layout from '../components/Layout.astro'
+import Icon from '../components/Icon.astro'
+import { index } from '../lib/data'
+import { categories, artwork, popular, type Category } from '../lib/catalog'
+---
+
+<Layout
+  title="Learn a game in 30 seconds"
+  description="Search board games, party games and card games for a three-sentence quick start, setup and tips."
+>
+  <section class="hero">
+    <img
+      class="mascot left"
+      src="/art/dice.svg"
+      width="320"
+      height="274"
+      alt=""
+    />
+    <img
+      class="mascot right"
+      src="/art/cards.svg"
+      width="320"
+      height="274"
+      alt=""
+    />
+    <h1>
+      Less reading.
+      <br />
+      <span>More playing.</span>
+    </h1>
+    <p>Got a new game? Let’s get you started.</p>
+    <div class="finder">
+      <div class="field">
+        <Icon name="search" size={30} />
+        <input
+          type="search"
+          aria-label="What game are you playing?"
+          placeholder="What game are you playing?"
+          id="query"
+          autocomplete="off"
+          role="combobox"
+          aria-autocomplete="list"
+          aria-expanded="false"
+          aria-controls="matches"
+        />
+        <kbd>/</kbd>
+        <button aria-label="Clear search" id="clear" hidden>
+          <Icon name="close" />
+        </button>
+      </div>
+      <div class="dropdown" hidden>
+        <div role="listbox" id="matches" aria-label="Matching games"></div>
+        <a class="line" id="web" target="_blank" rel="noopener noreferrer">
+          Search the web for official rules <Icon name="arrow" />
+        </a>
+      </div>
+    </div>
+  </section>
+  <section id="library" data-index={JSON.stringify(index)}>
+    <div class="filters" aria-label="Browse by category" role="group">
+      {Object.entries({ all: 'All games', ...categories }).map(
+        ([key, value]) => (
+          <button data-filter={key} aria-pressed={key === 'all'}>
+            <Icon name={key === 'all' ? 'grid' : (key as Category)} size={19} />
+            {value}
+          </button>
+        ),
+      )}
+    </div>
+    <div class="title">
+      <h2 id="heading" aria-live="polite">
+        <svg class="flame" aria-hidden="true" viewBox="0 0 40 46">
+          <path
+            d="M21 2C25 16 1 17 5 31a16 16 0 0 0 31-6c0-5-2-10-6-14q1 8-4 9 3-10-5-18Z"
+            fill="#ff593e"
+            stroke="currentColor"
+            stroke-linejoin="round"
+            stroke-width="2.8"
+          />
+          <path d="M21 23c-2 6-9 8-7 14s12 6 13-2q0-5-6-12" fill="#ffd43e" />
+        </svg>
+        <span>Popular games</span>
+      </h2>
+      <button class="line" id="view">
+        View all <Icon name="arrow" size={20} />
+      </button>
+    </div>
+    <div class="grid-list" id="results">
+      {popular.map((slug) => {
+        const game = index.find((g) => g.slug === slug)!
+        return (
+          <a
+            class="game"
+            href={'/games/' + slug + '/'}
+            data-art={artwork(game)}
+          >
+            <img
+              alt=""
+              width="180"
+              height="120"
+              src={'/art/' + artwork(game) + '.svg'}
+            />
+            <span class="adult" hidden={!game.adult}>
+              Adult
+            </span>
+            <h3>{game.name}</h3>
+            <div class="meta">
+              <Icon name="players" size={18} />
+              <span>{game.players}</span>
+              <Icon name="clock" size={17} />
+              <span>{game.minutes} min</span>
+            </div>
+            <div class="go">
+              <Icon name="arrow" />
+            </div>
+          </a>
+        )
+      })}
+    </div>
+    <div id="recent" hidden>
+      <h2>Recently viewed</h2>
+      <div class="grid-list"></div>
+    </div>
+  </section>
+  <noscript>
+    <p>Enable JavaScript for instant search, or browse the guides below.</p>
+    {index.map((game) => (
+      <p>
+        <a href={'/games/' + game.slug + '/'}>{game.name}</a>
+      </p>
+    ))}
+  </noscript>
+</Layout>
+<script>
+  import {
+    categories,
+    artwork,
+    popular,
+    type Category,
+    type Entry,
+  } from '../lib/catalog'
+  import { makeSearch } from '../lib/search'
+  const get = (selector: string) =>
+    document.querySelector<HTMLElement>(selector)!
+  const games: Entry[] = JSON.parse(get('#library').dataset.index!)
+  const bySlug = (slug: string) => games.find((g) => g.slug === slug)
+  const search = makeSearch(games)
+  const similar = makeSearch(games, 0.65)
+  const input = get('#query') as HTMLInputElement
+  const dropdown = get('.dropdown'),
+    list = get('#matches'),
+    recent = get('#recent')
+  const url = (game: Entry) => '/games/' + game.slug + '/'
+  const template = get('#results .game')
+  function render(target: Element, items: Entry[]) {
+    target.replaceChildren(
+      ...items.map((game) => {
+        const el = template.cloneNode(true) as HTMLAnchorElement
+        el.href = url(game)
+        const art = artwork(game)
+        el.dataset.art = art
+        el.querySelector('img')!.src = '/art/' + art + '.svg'
+        el.querySelector('h3')!.textContent = game.name
+        el.querySelector<HTMLElement>('.adult')!.hidden = !game.adult
+        const [players, time] = el.querySelectorAll('.meta span')
+        players.textContent = game.players
+        time.textContent = game.minutes + ' min'
+        return el
+      }),
+    )
+  }
+  function showRecent() {
+    try {
+      const seen: Entry[] = JSON.parse(localStorage.getItem('recent') || '[]')
+        .map(bySlug)
+        .filter(Boolean)
+      recent.hidden = !seen.length || browse !== 'popular'
+      render(get('#recent .grid-list'), seen)
+    } catch {
+      recent.hidden = true
+    }
+  }
+  let browse = 'popular'
+  function select(value: string, save = true) {
+    browse =
+      Object.hasOwn(categories, value) || value === 'all' ? value : 'popular'
+    const featured = browse === 'popular'
+    const items = featured
+      ? popular.map(bySlug).filter((g): g is Entry => !!g)
+      : games.filter((g) => browse === 'all' || g.category === browse)
+    get('.flame').style.display = featured ? '' : 'none'
+    get('#heading span').textContent = featured
+      ? 'Popular games'
+      : browse === 'all'
+        ? 'All games'
+        : categories[browse as Category]
+    get('#view').hidden = !featured
+    document
+      .querySelectorAll<HTMLElement>('[data-filter]')
+      .forEach((b) =>
+        b.setAttribute(
+          'aria-pressed',
+          String(b.dataset.filter === (featured ? 'all' : browse)),
+        ),
+      )
+    get('#results').classList.toggle('compact', !featured)
+    render(get('#results'), items)
+    showRecent()
+    if (save)
+      history.pushState(
+        null,
+        '',
+        featured ? '/' : '/?browse=' + browse + '#library',
+      )
+  }
+  function load() {
+    select(
+      new URLSearchParams(location.search).get('browse') || 'popular',
+      false,
+    )
+  }
+  if (location.search) load()
+  window.addEventListener('popstate', load)
+  window.addEventListener('pageshow', showRecent)
+  document
+    .querySelectorAll<HTMLButtonElement>('[data-filter]')
+    .forEach((b) => (b.onclick = () => select(b.dataset.filter!)))
+  get('#view').onclick = () => {
+    select('all')
+    get('#library').scrollIntoView()
+    get('[data-filter=all]').focus({ preventScroll: true })
+  }
+  let active = -1
+  function close() {
+    dropdown.hidden = true
+    active = -1
+    input.removeAttribute('aria-activedescendant')
+    input.setAttribute('aria-expanded', 'false')
+  }
+  function update() {
+    close()
+    const q = input.value.trim()
+    get('#clear').hidden = !input.value
+    get('kbd').hidden = !!input.value
+    if (!q) return
+    const found = search(q).slice(0, 5)
+    list.replaceChildren()
+    if (!found.length) {
+      const p = document.createElement('p')
+      p.textContent = 'No match. Try one of these games instead.'
+      list.append(p)
+      found.push(...similar(q).slice(0, 3))
+      if (!found.length)
+        found.push(...popular.slice(0, 3).map((slug) => bySlug(slug)!))
+    }
+    found.forEach((g, i) => {
+      const link = document.createElement('a')
+      link.href = url(g)
+      link.id = 'option-' + i
+      link.setAttribute('role', 'option')
+      link.textContent = g.name + (g.adult ? ' · Adult' : '')
+      const tag = document.createElement('small')
+      tag.textContent = categories[g.category]
+      link.append(tag)
+      list.append(link)
+    })
+    ;(get('#web') as HTMLAnchorElement).href =
+      'https://www.google.com/search?q=' +
+      encodeURIComponent(q + ' official game rules')
+    dropdown.hidden = false
+    input.setAttribute('aria-expanded', 'true')
+  }
+  input.oninput = input.onfocus = update
+  input.onkeydown = (e) => {
+    if (e.key === 'Escape') {
+      e.preventDefault()
+      close()
+      return
+    }
+    if (e.key === 'Enter' && !dropdown.hidden) {
+      const option = list.querySelectorAll('a')[active < 0 ? 0 : active]
+      if (active >= 0 || !list.querySelector('p')) option?.click()
+    }
+    if (['ArrowDown', 'ArrowUp'].includes(e.key) && input.value.trim()) {
+      e.preventDefault()
+      if (dropdown.hidden) update()
+      const links = list.querySelectorAll('a')
+      active =
+        e.key === 'ArrowDown'
+          ? (active + 1) % links.length
+          : active <= 0
+            ? links.length - 1
+            : active - 1
+      links.forEach((item, i) =>
+        item.setAttribute('aria-selected', String(i === active)),
+      )
+      input.setAttribute('aria-activedescendant', links[active].id)
+      links[active].scrollIntoView({ block: 'nearest' })
+    }
+  }
+  get('#clear').onclick = () => {
+    input.value = ''
+    input.focus()
+    update()
+  }
+  document.addEventListener('keydown', (e) => {
+    if (
+      e.key === '/' &&
+      !e.metaKey &&
+      !e.ctrlKey &&
+      document.activeElement !== input
+    ) {
+      e.preventDefault()
+      input.focus()
+    }
+  })
+  for (const event of ['focusin', 'click'])
+    document.addEventListener(event, (e) => {
+      if (!get('.finder').contains(e.target as Node)) close()
+    })
+</script>
+<style is:global>
+  .hero {
+    text-align: center;
+    position: relative;
+    padding: 58px 0 0;
+  }
+  h1 {
+    font-size: clamp(54px, 6.7vw, 92px);
+    line-height: 0.98;
+    letter-spacing: -0.043em;
+  }
+  h1 span {
+    color: var(--red);
+  }
+  .hero p {
+    margin: 20px 0 26px;
+    font-weight: 600;
+    font-size: clamp(17px, 1.65vw, 22px);
+    letter-spacing: -0.035em;
+  }
+  .mascot {
+    position: absolute;
+    width: 24%;
+    height: auto;
+    top: 13%;
+    pointer-events: none;
+  }
+  .left {
+    left: -1.5%;
+  }
+  .right {
+    right: -1.5%;
+  }
+  .finder {
+    width: min(660px, 68%);
+    margin: auto;
+    position: relative;
+    z-index: 3;
+    text-align: left;
+  }
+  .field,
+  .dropdown {
+    background: white;
+    border: 3px solid var(--ink);
+    box-shadow: 4px 5px var(--ink);
+  }
+  .field {
+    display: flex;
+    align-items: center;
+    height: 76px;
+    padding: 0 24px;
+    gap: 15px;
+    border-radius: 99px;
+  }
+  input {
+    outline: none !important;
+    border: none;
+    min-width: 0;
+    flex: 1;
+    font-size: 21px;
+    letter-spacing: -0.025em;
+    font-weight: 650;
+    background: none;
+    padding: 0;
+  }
+  input::placeholder {
+    color: #646978;
+    opacity: 1;
+  }
+  input::-webkit-search-cancel-button {
+    display: none;
+  }
+  kbd {
+    background: #faf8f3;
+    border: 1.5px solid #c9c7c2;
+    color: #656572;
+    font: 700 18px/30px monospace;
+    padding: 3px 11px;
+    border-radius: 8px;
+  }
+  #clear {
+    width: 36px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+  }
+  .dropdown {
+    position: absolute;
+    top: calc(100% + 14px);
+    width: 100%;
+    padding: 8px;
+    border-radius: 24px;
+  }
+  .dropdown a,
+  .dropdown p {
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: 750;
+    margin: 0;
+  }
+  .dropdown small,
+  .dropdown p {
+    color: #596275;
+    font-weight: 550;
+  }
+  .dropdown a:hover,
+  .dropdown [aria-selected='true'] {
+    background: #fff0ab;
+  }
+  #web {
+    border-top: 1px solid #ddd;
+    border-radius: 0;
+    font-size: 15px;
+    color: #2852b2;
+  }
+  #library {
+    scroll-margin: 16px;
+  }
+  .filters {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 32px 0 0;
+  }
+  .filters button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 2px solid var(--ink);
+    border-radius: 99px;
+    min-height: 43px;
+    background: #fffdf6;
+    padding: 8px 17px;
+    font-size: 15px;
+    font-weight: 800;
+  }
+  .filters button:hover {
+    transform: translateY(-2px);
+    box-shadow: 2px 2px var(--ink);
+  }
+  .filters .family {
+    fill: #ffd84e;
+  }
+  .filters .card {
+    fill: #ff7b64;
+  }
+  .filters .party {
+    fill: #bd9aff;
+  }
+  .filters .strategy {
+    fill: var(--mint);
+  }
+  .filters .two-player {
+    fill: #93baff;
+  }
+  .filters button[aria-pressed='true'] {
+    background: var(--ink);
+    color: white;
+  }
+  .filters [aria-pressed='true'] svg {
+    fill: none;
+  }
+  .title,
+  #heading {
+    display: flex;
+    align-items: center;
+  }
+  .title {
+    justify-content: space-between;
+    margin: 52px 0 22px;
+  }
+  #heading {
+    gap: 10px;
+  }
+  .flame {
+    width: 36px;
+    transform: rotate(9deg);
+  }
+  #view {
+    min-height: 44px;
+    font-size: 16px;
+  }
+  .grid-list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+  }
+  .game {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 12px 20px 20px;
+    background: #ffad99;
+    border: var(--outline);
+    box-shadow: var(--shadow);
+    border-radius: 23px;
+    min-height: 220px;
+  }
+  .compact .game {
+    min-height: 126px;
+    padding-top: 22px;
+    justify-content: center;
+  }
+  .compact img {
+    display: none;
+  }
+  .compact .adult {
+    position: static;
+    align-self: start;
+    margin-bottom: 6px;
+  }
+  .game:hover {
+    transform: translateY(-5px) rotate(-1deg);
+    box-shadow: 4px 8px var(--ink);
+  }
+  .game img {
+    align-self: center;
+    width: 100%;
+    height: 122px;
+    object-fit: contain;
+    margin: auto 0 8px;
+  }
+  .game h3 {
+    font-size: clamp(23px, 2.1vw, 30px);
+    padding-right: 32px;
+    overflow-wrap: anywhere;
+  }
+  .meta {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+    font-weight: 750;
+    margin-top: 8px;
+  }
+  .meta .clock {
+    margin-left: 9px;
+  }
+  .go {
+    position: absolute;
+    right: 15px;
+    bottom: 20px;
+    display: grid;
+    place-items: center;
+    background: #fffdf5;
+    border: 2px solid;
+    border-radius: 100%;
+    width: 34px;
+    height: 34px;
+  }
+  [data-art='monopoly'],
+  [data-art='chess'] {
+    background: #ffdf67;
+  }
+  [data-art='catan'],
+  [data-art='dobble'] {
+    background: #90e1bc;
+  }
+  [data-art='codenames'],
+  [data-art='jenga'] {
+    background: #a8ccff;
+  }
+  [data-art='ticket-to-ride'] {
+    background: #d7bcff;
+  }
+  .adult {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    border-radius: 22px;
+    background: var(--ink);
+    color: white;
+    padding: 4px 10px;
+    font-size: 13px;
+  }
+  #recent h2 {
+    margin: 50px 0 22px;
+  }
+  @media (max-width: 1050px) {
+    .grid-list {
+      gap: 18px;
+    }
+    .game {
+      padding: 10px 13px 16px;
+    }
+    .go {
+      width: 28px;
+      height: 28px;
+      right: 9px;
+      bottom: 44px;
+    }
+    .game h3 {
+      padding-right: 24px;
+    }
+    .filters {
+      gap: 8px;
+    }
+    .filters button {
+      padding: 8px 12px;
+    }
+  }
+  @media (max-width: 850px) {
+    .grid-list {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .finder {
+      width: 85%;
+    }
+    .mascot {
+      top: 14%;
+      width: 23%;
+    }
+    .hero {
+      padding-top: 45px;
+    }
+  }
+  @media (min-width: 701px) and (max-width: 940px) {
+    .filters {
+      display: grid;
+      grid-template-columns: repeat(3, 156px);
+    }
+    .filters button {
+      justify-content: center;
+    }
+  }
+  @media (max-width: 700px) {
+    .hero {
+      padding-top: 49px;
+    }
+    .hero h1 {
+      font-size: clamp(34px, 8.4vw, 53px);
+    }
+    .mascot {
+      width: 22%;
+      top: 13%;
+    }
+    .left {
+      left: -5%;
+    }
+    .right {
+      right: -5%;
+    }
+    .hero p {
+      font-size: 16px;
+      margin: 18px 0 20px;
+    }
+    .finder {
+      width: 100%;
+    }
+    .field {
+      height: 60px;
+      padding: 0 16px;
+      gap: 10px;
+    }
+    .field .icon {
+      width: 24px;
+    }
+    input {
+      font-size: 17px;
+    }
+    kbd {
+      display: none;
+    }
+    .filters {
+      padding-top: 26px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .filters button {
+      font-size: 13px;
+      padding: 6px 2px;
+      justify-content: center;
+      gap: 4px;
+      min-height: 42px;
+      letter-spacing: -0.035em;
+    }
+    .filters svg {
+      width: 16px;
+    }
+    .title {
+      margin: 28px 0 14px;
+    }
+    #heading {
+      font-size: 25px;
+      gap: 5px;
+    }
+    .flame {
+      width: 26px;
+    }
+    #view {
+      font-size: 14px;
+      gap: 4px;
+    }
+    .grid-list {
+      gap: 16px 13px;
+    }
+    .game {
+      padding: 7px 10px 13px;
+      border-radius: 17px;
+      min-height: 165px;
+      box-shadow: 2px 3px var(--ink);
+    }
+    .game img {
+      height: 88px;
+    }
+    .game h3 {
+      font-size: 21px;
+      padding: 0;
+    }
+    .meta {
+      font-size: 12px;
+      gap: 3px;
+      margin-top: 6px;
+      flex-wrap: wrap;
+    }
+    .meta .icon {
+      width: 15px;
+    }
+    .meta .clock {
+      margin-left: 4px;
+    }
+    .go {
+      display: none;
+    }
+  }
+  @media (max-width: 480px) {
+    .mascot {
+      width: 21%;
+      top: 18%;
+    }
+    .hero h1 {
+      font-size: 8.2vw;
+    }
+    .hero p {
+      font-size: 15px;
+    }
+    .filters button {
+      font-size: 12.5px;
+    }
+    .field {
+      padding: 0 12px;
+    }
+  }
+  @media (max-width: 365px) {
+    .filters svg {
+      display: none;
+    }
+    #heading {
+      font-size: 21px;
+    }
+    input {
+      font-size: 16px;
+    }
+    .meta {
+      font-size: 11px;
+    }
+  }
+</style>

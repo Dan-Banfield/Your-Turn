@@ -1,0 +1,28 @@
+{
+  "name": "Time’s Up!",
+  "aliases": [],
+  "category": "party",
+  "players": "3+",
+  "minutes": "60",
+  "age": 12,
+  "edition": "2021 edition",
+  "summary": "Teams identify the same set of famous people or things through three rounds. Round one allows descriptions, round two allows one word, and round three allows gestures only. Score one point per correct card; the team with most points wins.",
+  "setup": [
+    "Select a deck, split into teams and shuffle the cards.",
+    "Set a timer and choose a starting team."
+  ],
+  "firstTurn": "Describe a name from the deck in round one; the same name returns later for a one-word clue and then a mime.",
+  "tricky": [
+    "The same cards are used in each round.",
+    "Round two uses one word; round three uses mime without speech."
+  ],
+  "win": "Team with the most cards over all three rounds wins.",
+  "references": [
+    {
+      "title": "Time’s Up! 21st Anniversary Edition official rules PDF (R&R Games)",
+      "url": "https://www.rnrgames.com/Content/RRGames/images/ProductRules/TU_21stAnniv_rules.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

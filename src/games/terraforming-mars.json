@@ -1,0 +1,31 @@
+{
+  "name": "Terraforming Mars",
+  "aliases": [
+    "Terraforming Mars board game"
+  ],
+  "category": "strategy",
+  "players": "1–5",
+  "minutes": "120",
+  "age": 12,
+  "edition": "Base game",
+  "summary": "Play corporations and project cards to raise temperature, oxygen and ocean coverage on Mars. These global parameters and your Terraform Rating create income and points. When all three global parameters are complete, finish the generation and highest score wins.",
+  "setup": [
+    "Put the temperature, oxygen, and ocean markers at their starting spaces and set the generation marker to 1.",
+    "Give each player a corporation and its starting money; use the beginner corporation setup if this is your first game.",
+    "Deal 10 project cards to each player; pay 3 M€ for each card you keep, then discard the rest."
+  ],
+  "firstTurn": "Take 1 or 2 actions, then pass. For example, pay a card's cost to play it if you meet its requirements, or pay 18 M€ for the standard project that places an ocean and raise the Terraform Rating.",
+  "tricky": [
+    "A standard project is always available; events resolve once and go to the discard pile.",
+    "Terraform Rating rises when you raise a global parameter."
+  ],
+  "win": "After final greenery placement and scoring, highest total of TR, cards, milestones, awards and board points wins.",
+  "references": [
+    {
+      "title": "Terraforming Mars rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/terraforming-mars/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

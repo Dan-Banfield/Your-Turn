@@ -1,0 +1,30 @@
+{
+  "name": "Euchre",
+  "aliases": [
+    "Four-player Euchre"
+  ],
+  "category": "card",
+  "players": "4",
+  "minutes": "30–60",
+  "age": 10,
+  "edition": "North American four-player version",
+  "summary": "Partners try to win at least three of five tricks after a trump suit is chosen. The jack of trump and the other jack of the same colour are the two highest trumps. First team to 10 points wins.",
+  "setup": [
+    "Sit opposite your partner. From a standard deck use 9 through ace of each suit. Deal five each and turn one of the four remaining cards face up.",
+    "Starting left of dealer, pass or make the turned suit trump. If everyone passes, turn it down and go round once more to name another suit. If nobody does, redeal."
+  ],
+  "firstTurn": "If the upcard is the ace of hearts and you hold both red jacks, order it up. The dealer picks it up and discards a card, hearts become trumps and you hold the two strongest cards.",
+  "tricky": [
+    "The jack of trump ranks first. The other jack of that colour counts as trump and ranks second.",
+    "Follow the suit led if possible. Highest trump wins, otherwise highest of the led suit. The winner leads next."
+  ],
+  "win": "Score makers 1 for three or four tricks, 2 for five; defenders score 2 for euchring. First to 10 wins.",
+  "references": [
+    {
+      "title": "Pagat Euchre",
+      "url": "https://www.pagat.com/euchre/euchre.html"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

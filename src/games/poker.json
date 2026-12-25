@@ -1,0 +1,31 @@
+{
+  "name": "Poker",
+  "aliases": [
+    "Texas Hold’em"
+  ],
+  "category": "card",
+  "players": "2–10",
+  "minutes": "30–90",
+  "age": 18,
+  "edition": "No-limit Texas Hold’em, common casino rules",
+  "summary": "Each player combines two private hole cards with five shared community cards to make the best five-card poker hand. Betting happens before and between community-card reveals. Win the pot by showing the best hand or by making everyone else fold.",
+  "setup": [
+    "Choose a dealer and give everyone an equal stack of play chips. Set the two blind amounts.",
+    "The next two players clockwise post small and big blinds. Heads up, the dealer posts the small blind.",
+    "Shuffle a standard deck and deal two private cards each. Action starts left of the big blind."
+  ],
+  "firstTurn": "With blinds of one and two chips and no raises, the first player can fold, call for two chips or raise to at least four.",
+  "tricky": [
+    "After opening bets, deal three shared cards, then a fourth and a fifth, with a betting round after each reveal.",
+    "Use any five of the seven cards, even all five shared cards. Suits do not break ties."
+  ],
+  "win": "At showdown the best standard poker hand wins the pot; if all others fold, the last player remaining wins.",
+  "references": [
+    {
+      "title": "Pagat Texas Hold’em",
+      "url": "https://www.pagat.com/poker/variants/texasholdem.html"
+    }
+  ],
+  "verified": true,
+  "adult": true
+}

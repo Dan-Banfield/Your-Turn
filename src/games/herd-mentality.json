@@ -1,0 +1,28 @@
+{
+  "name": "Herd Mentality",
+  "aliases": [],
+  "category": "party",
+  "players": "4–20",
+  "minutes": "20",
+  "age": 10,
+  "edition": "2020 edition",
+  "summary": "Everyone answers the same question secretly, aiming to match the group’s most common answer. If your answer is the odd one out, you take the pink cow and cannot win while holding it. Collect eight cows to win, provided you do not hold the pink cow.",
+  "setup": [
+    "Put question cards and cow tokens in the centre, including the pink cow.",
+    "Choose a reader and give each player a way to write an answer."
+  ],
+  "firstTurn": "For “Name a pizza topping”, write one answer secretly, then reveal together and group identical answers.",
+  "tricky": [
+    "A tie for most common answer means there is no single herd majority.",
+    "A player holding the pink cow cannot win until they pass it on."
+  ],
+  "win": "First to eight cow tokens wins if they do not hold the pink cow.",
+  "references": [
+    {
+      "title": "Herd Mentality official rules and how to play",
+      "url": "https://bigpotato.com/products/herd-mentality/"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 274" fill="none" stroke="#192437" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<pattern id="p" width="19" height="24" patternUnits="userSpaceOnUse"><path d="m0 12 9.5-12L19 12 9.5 24Z" fill="#6b97ff" stroke="none"/></pattern>
+<path id="heart" d="M0 24C-4 18-33 0-24-15Q-14-32 0-16 15-33 25-15 34 0 0 24Z" fill="#ff513c" stroke="none"/>
+</defs>
+<ellipse cx="154" cy="246" rx="89" ry="8" fill="#192437" stroke="none" opacity=".14"/>
+<path d="M227 199c35 19 78-23 53-36s-32 54 37 54" stroke-width="3" stroke-dasharray="7 10"/>
+<g transform="rotate(25 165 138)">
+<rect x="108" y="49" width="121" height="167" rx="14" fill="#4173f5"/>
+<rect x="118" y="59" width="101" height="147" rx="7" fill="url(#p)" stroke="#fff9e9" stroke-width="3"/>
+</g>
+<g transform="rotate(-12 125 130)">
+<rect x="61" y="41" width="122" height="169" rx="14" fill="#192437"/>
+<rect x="58" y="37" width="122" height="169" rx="14" fill="#fffef5"/>
+<path d="m69 68 7-19 7 19m-11-6h8m75 115 7 18 7-18m-11 6h8" stroke="#f74534"/>
+<use href="#heart" transform="translate(76 80) scale(.32)"/><use href="#heart" transform="translate(162 164) rotate(180) scale(.32)"/>
+<use href="#heart" transform="translate(119 123) scale(1.57)"/>
+<path d="M107 117v6m23-6v6" stroke-width="6"/><path d="M110 132q9 10 18 0" stroke-width="3.5"/>
+</g>
+<g transform="rotate(10 213 204)">
+<path fill="#5ccca2" d="M175 215q22-20 23-44a29 29 0 1 1 31 0q3 26 23 44l5 13q-7 24-87 7Z"/>
+<path fill="#2ca578" stroke="none" d="M224 125q28 20-9 44 3 36 24 52l12-6q-21-23-23-45 28-23-4-45Z"/>
+<path d="M196 141q2-7 10-10" stroke="white" stroke-width="6"/>
+<rect x="191" y="169" width="45" height="12" rx="6" fill="#85dfb5"/>
+<path fill="#62d9a9" d="M175 213q35 11 77 0 12 4 8 21-38 15-93 2-4-17 8-23Z"/>
+</g>
+<path fill="#ffd447" d="M264 11q3 24 24 30-20 3-24 28-5-25-24-28 20-6 24-30Z"/>
+<path d="m27 46-12-7m24-7-7-16m24 9 2-16" stroke-width="5"/>
+<path fill="#ff6043" d="M29 178q2 17 17 20-15 4-17 21-4-16-17-21 13-4 17-20Z" stroke-width="3"/>
+</svg>

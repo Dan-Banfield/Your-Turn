@@ -1,0 +1,28 @@
+{
+  "name": "Phase 10",
+  "aliases": [],
+  "category": "card",
+  "players": "2–6",
+  "minutes": "45–60",
+  "age": 7,
+  "edition": "Classic card game",
+  "summary": "Complete ten ordered phases, each requiring a specified set, run or colour group. In each turn draw a card, optionally lay down your current phase, then discard. First to complete phase ten wins, with points breaking ties.",
+  "setup": [
+    "Deal ten cards to each player and place the rest as draw pile; turn one card up for discard.",
+    "Use the phase reference cards to check the ten phases."
+  ],
+  "firstTurn": "For phase one, collect two sets of three. If you have three 5s and two 8s, pick up a discarded 8, lay down both sets and discard one card.",
+  "tricky": [
+    "Complete phases in order, and only one phase per hand.",
+    "After laying down a phase, add spare cards to any completed phase where they fit."
+  ],
+  "win": "At the end of a hand, anyone who finished their phase advances. The first to complete phase ten wins, with lower penalty points breaking ties. Leftover 1–9 cards cost 5 each, 10–12 cost 10, Skips cost 15 and Wilds cost 25.",
+  "references": [
+    {
+      "title": "Phase 10 rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/phase-10/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

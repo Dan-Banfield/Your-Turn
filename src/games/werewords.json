@@ -1,0 +1,29 @@
+{
+  "name": "Werewords",
+  "aliases": [],
+  "category": "party",
+  "players": "4–10",
+  "minutes": "10",
+  "age": 8,
+  "edition": "2017 base game",
+  "summary": "Ask the silent Mayor yes-or-no questions and use the answer tokens to guess a secret word. The Seer knows it and wants to help, while a hidden werewolf tries to waste time. Guess the word without exposing the Seer, or catch a werewolf if you fail.",
+  "setup": [
+    "Get the Werewords app ready and put out the answer tokens. Use a Mayor, Seer and werewolf, adding a second werewolf from seven players. Add villagers until there’s one card more than players.",
+    "Deal one each and leave one in the centre. For your first game, redeal if nobody gets Mayor. The Mayor reveals that card and secretly takes the spare role.",
+    "Follow the app’s night prompts. The Mayor picks the word, then the Seer and werewolves secretly see it."
+  ],
+  "firstTurn": "Ask “Is it something you eat?” The Mayor hands you a Yes token, so you could narrow it down with “Is it a fruit?”",
+  "tricky": [
+    "The Mayor uses tokens instead of speaking or pointing. Ask one question at a time.",
+    "Ask for the exact word to claim it. The Seer should help without making their knowledge too obvious."
+  ],
+  "win": "If the word is guessed, the werewolf has 15 seconds to identify the Seer and steal the win. If time or tokens run out first, the village must vote out a werewolf to win.",
+  "references": [
+    {
+      "title": "Werewords rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/werewords/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

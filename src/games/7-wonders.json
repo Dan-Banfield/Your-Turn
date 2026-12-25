@@ -1,0 +1,32 @@
+{
+  "name": "7 Wonders",
+  "aliases": [
+    "Seven Wonders"
+  ],
+  "category": "strategy",
+  "players": "3–7",
+  "minutes": "30",
+  "age": 10,
+  "edition": "2nd edition",
+  "summary": "Draft and play buildings to grow your city, build your Wonder, and compete with your two neighbors militarily. Each Age ends with a conflict; after three Ages, score your city, Wonder, conflicts, and coins. The player with the most victory points wins.",
+  "setup": [
+    "Separate Age I, II, and III cards and remove cards requiring more players than are playing.",
+    "For Age III, randomly keep players + 2 Guild cards; shuffle each Age deck. Give each player a Wonder board and 3 coins, and place conflict tokens in a shared reserve.",
+    "At the start of each Age, deal 7 cards to each player."
+  ],
+  "firstTurn": "Choose one card from your hand and play it face down; then reveal together and either build it by paying its cost, use it to build your next Wonder stage, or discard it for 3 coins. Pass the remaining hand in the direction shown for that Age.",
+  "tricky": [
+    "You cannot build two Buildings with the same name; Wonder stages must be built from left to right.",
+    "Compare military strength with each neighbor separately at the end of every Age; ties give neither player a token.",
+    "Resources remain available throughout the game; when buying, pay each resource to its producing neighbor separately."
+  ],
+  "win": "After Age III conflict, add points from cards, Wonder, science, military tokens, and coins; highest total wins. Resolve ties using the rulebook scoring procedure.",
+  "references": [
+    {
+      "title": "Repos Production official 2nd edition English rulebook PDF",
+      "url": "https://cdn.svc.asmodee.net/production-rprod/storage/downloads/games/7wonders/en/sev-en02-rules-1716388903zBEZx.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

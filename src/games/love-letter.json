@@ -1,0 +1,28 @@
+{
+  "name": "Love Letter",
+  "aliases": [],
+  "category": "card",
+  "players": "2–6",
+  "minutes": "20",
+  "age": 10,
+  "edition": "2019 edition",
+  "summary": "Each turn draw one card, then play one of the two cards in your hand. Use its effect to eliminate rivals or gain information while keeping your own card hidden. Win the round by being last in or holding the highest card when the deck runs out.",
+  "setup": [
+    "Shuffle all 21 character cards and set one aside face down without looking. With two players, also set three more aside face up.",
+    "Deal one card each. Put the rest face down within reach, alongside the favour tokens."
+  ],
+  "firstTurn": "Draw a card, then play either card; for example play Guard and name a rival’s likely card to try to eliminate them.",
+  "tricky": [
+    "Guard cannot guess Guard.",
+    "A round ends when all others are out or the draw pile is empty; compare card values then."
+  ],
+  "win": "Each round winner gets a token, including everyone tied for highest. For two, three, four, five or six players, aim for six, five, four, three or three tokens respectively.",
+  "references": [
+    {
+      "title": "Love Letter rules (Z-Man Games)",
+      "url": "https://cdn.svc.asmodee.net/production-zman/uploads/2026/04/LL_Rulebook_with_Bag.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

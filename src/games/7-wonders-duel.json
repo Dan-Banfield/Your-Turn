@@ -1,0 +1,32 @@
+{
+  "name": "7 Wonders Duel",
+  "aliases": [
+    "7 Wonders: Duel"
+  ],
+  "category": "two-player",
+  "players": "2",
+  "minutes": "30",
+  "age": 10,
+  "edition": "Repos Production edition",
+  "summary": "Draft revealed cards from a shared display and use them to build resources, science, military strength and civic points. Cards become available as cards above them are removed. Win immediately by military or science dominance, or score the most points at the end.",
+  "setup": [
+    "Build the age card structures as shown, with some cards face down and some face up.",
+    "Lay out progress tokens and military board; each player takes a wonder draft turn.",
+    "Each player drafts four wonders; place the eight chosen wonders by the card structure."
+  ],
+  "firstTurn": "For example, take an uncovered resource card, pay its cost if needed, and either build it, discard for coins or build a wonder.",
+  "tricky": [
+    "A card is available only if no card covers any part of it.",
+    "If the seventh wonder is built, the game ends immediately; a player cannot build more than seven total.",
+    "Military victory occurs when the conflict pawn reaches the opponent’s capital; science victory needs six different symbols."
+  ],
+  "win": "Military or science can win instantly; otherwise most points after Age III wins.",
+  "references": [
+    {
+      "title": "7 Wonders Duel rules",
+      "url": "https://cdn.svc.asmodee.net/production-rprod/storage/downloads/games/7wonders-duel/en/7du-rules-us-15990558193s5I6.pdf"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

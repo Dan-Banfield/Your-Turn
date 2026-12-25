@@ -1,0 +1,31 @@
+{
+  "name": "Hearts",
+  "aliases": [
+    "Black Lady"
+  ],
+  "category": "card",
+  "players": "4",
+  "minutes": "30–60",
+  "age": 8,
+  "edition": "Four-player standard Hearts",
+  "summary": "Avoid taking hearts and the queen of spades in tricks. Players must follow the led suit when able, and the highest card of that suit takes the trick. Lowest penalty score wins.",
+  "setup": [
+    "Deal 13 cards each from a standard deck.",
+    "Pass three cards left on the first deal, right on the second, across on the third and keep all on the fourth. Repeat this cycle.",
+    "Whoever holds the 2 of clubs leads it."
+  ],
+  "firstTurn": "The 2 of clubs leads. If you have the 5 and ace of clubs, play the 5 to reduce the chance of taking this trick.",
+  "tricky": [
+    "No points may be played on the first trick unless unavoidable; hearts cannot be led until broken, except when only hearts remain.",
+    "Shooting the moon gives other players 26 points in this common scoring."
+  ],
+  "win": "Each heart costs one point and the queen of spades costs 13. Take all 26 in one hand and instead add 26 to each rival. When anyone reaches 100, lowest total wins.",
+  "references": [
+    {
+      "title": "Pagat Hearts",
+      "url": "https://www.pagat.com/reverse/hearts.html"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

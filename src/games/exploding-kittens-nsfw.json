@@ -1,0 +1,28 @@
+{
+  "name": "Exploding Kittens: NSFW Edition",
+  "aliases": [],
+  "category": "party",
+  "players": "2–5",
+  "minutes": "15",
+  "age": 18,
+  "edition": "NSFW base edition",
+  "summary": "Players draw and play action cards while trying not to draw an Exploding Kitten. A player who draws one is eliminated unless they can defuse it, then secretly return it to the deck. Be the last player remaining.",
+  "setup": [
+    "Remove all Exploding Kittens and Defuse cards; shuffle the rest and deal seven cards plus one Defuse to each player.",
+    "Add back one fewer Exploding Kitten than the number of players and shuffle."
+  ],
+  "firstTurn": "Play a See the Future card to peek at the top three cards, then decide whether to play another card before drawing.",
+  "tricky": [
+    "Defuse lets you secretly place the kitten back anywhere in the draw pile.",
+    "Skip ends a turn without drawing; Attack makes the next player take two turns."
+  ],
+  "win": "Last player not exploded wins.",
+  "references": [
+    {
+      "title": "Exploding Kittens official rules (base rules used by NSFW Edition)",
+      "url": "https://www.explodingkittens.com/pages/rules-kittens"
+    }
+  ],
+  "verified": true,
+  "adult": true
+}

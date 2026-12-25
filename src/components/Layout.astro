@@ -1,0 +1,104 @@
+---
+import '@fontsource/caprasimo/latin-400.css'
+import '@fontsource-variable/dm-sans/index.css'
+import '../styles/base.css'
+import Icon from './Icon.astro'
+import { index } from '../lib/data'
+interface Props {
+  title: string
+  description: string
+  slug?: string
+}
+const { title, description, slug } = Astro.props
+---
+
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#fff9eb" />
+    <link rel="icon" href="/icon.svg" />
+    <title>{title} | Your Turn!</title>
+  </head>
+  <body data-slug={slug}>
+    <a class="skip" href="#main">
+      Skip to content
+    </a>
+    <header class="wrap">
+      <a class="brand" href="/">
+        <img width="45" height="45" src="/icon.svg" alt="" />
+        Your Turn!
+      </a>
+      <nav aria-label="Games">
+        <a class="all-link" href="/?browse=all#library">
+          <Icon name="grid" size={18} />
+          All games
+        </a>
+        <button
+          class="btn"
+          id="random"
+          data-games={index.map((e) => e.slug).join(',')}
+        >
+          <Icon name="dice" />
+          Surprise me!
+        </button>
+      </nav>
+    </header>
+    <main id="main" class="wrap">
+      <slot />
+    </main>
+    <footer class="wrap">
+      Your Turn! <span>Independent game guides · No accounts or tracking</span>
+    </footer>
+    <script>
+      const random = document.querySelector<HTMLButtonElement>('#random')!
+      const slug = document.body.dataset.slug
+      const choices = random.dataset.games!.split(',').filter((s) => s !== slug)
+      random.onclick = () => {
+        if (!choices.length) return
+        random.classList.add('rolling')
+        setTimeout(
+          () =>
+            location.assign(
+              '/games/' +
+                choices[Math.floor(Math.random() * choices.length)] +
+                '/',
+            ),
+          matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 300,
+        )
+      }
+      window.addEventListener('pageshow', () =>
+        random.classList.remove('rolling'),
+      )
+      if (slug) {
+        try {
+          const recent: string[] = JSON.parse(
+            localStorage.getItem('recent') || '[]',
+          )
+          localStorage.setItem(
+            'recent',
+            JSON.stringify(
+              [slug, ...recent.filter((s) => s !== slug)].slice(0, 4),
+            ),
+          )
+        } catch {}
+      }
+      if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+        navigator.serviceWorker
+          .register('/sw.js')
+          .then(() => navigator.serviceWorker.ready)
+          .then((reg) =>
+            reg.active?.postMessage({
+              page: location.pathname,
+              assets: performance
+                .getEntriesByType('resource')
+                .map((e) => e.name),
+            }),
+          )
+          .catch(() => {})
+      }
+    </script>
+  </body>
+</html>

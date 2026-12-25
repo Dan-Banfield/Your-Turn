@@ -1,0 +1,28 @@
+{
+  "name": "Telestrations",
+  "aliases": [],
+  "category": "party",
+  "players": "4–8",
+  "minutes": "30",
+  "age": 12,
+  "edition": "8-player edition",
+  "summary": "Players alternate drawing a secret word and guessing what the previous person drew. Pass sketchbooks around so a word becomes a chain of drawings and guesses. At the end, reveal the chain and award points for amusing results.",
+  "setup": [
+    "Give each player a sketchbook, marker and secret word card.",
+    "Players write their word, then flip to the next page."
+  ],
+  "firstTurn": "Write your secret word on the first page, turn the page, draw it without letters, then pass the sketchbook.",
+  "tricky": [
+    "No letters, numbers or spoken hints in the drawing.",
+    "Follow your edition’s pass direction and scoring; the game is for laughs, not elimination."
+  ],
+  "win": "After all sketchbooks have been revealed, the player with the most points wins; the group may instead play casually without scoring.",
+  "references": [
+    {
+      "title": "Telestrations rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/telestrations/game-rules.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}

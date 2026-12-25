@@ -1,0 +1,31 @@
+{
+  "name": "Dobble",
+  "aliases": [
+    "Spot It!",
+    "Spot It"
+  ],
+  "category": "card",
+  "players": "2–8",
+  "minutes": "15",
+  "age": 6,
+  "edition": "Classic Dobble, Tower mini-game",
+  "summary": "Flip your card and spot the one symbol it shares with the top card in the middle. Call the symbol first to take that card and cover your old one. When the middle pile runs out, whoever has the most cards wins.",
+  "setup": [
+    "Shuffle the 55 cards and pick one of the five mini-games.",
+    "For the Tower, give each player one face-down card and put the rest face up in the centre."
+  ],
+  "firstTurn": "If your card and the centre card both show a sun, shout “sun” and take the card. Now look for a match using your new top card.",
+  "tricky": [
+    "Name the symbol before taking or placing a card.",
+    "Mini-games have different goals; use the instructions for the selected mode."
+  ],
+  "win": "Use the selected mini-game’s objective; in Tower, most collected cards wins.",
+  "references": [
+    {
+      "title": "Dobble rules (UltraBoardGames)",
+      "url": "https://www.ultraboardgames.com/spot-it/mini-games.php"
+    }
+  ],
+  "verified": true,
+  "adult": false
+}
